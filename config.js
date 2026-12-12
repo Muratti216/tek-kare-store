@@ -1,7 +1,6 @@
 /* Tek Kare mağaza sayfası ayarları.
    Linkleri ve görselleri sadece buradan değiştir. Boş ("") bırakılan alanlar sayfada gizlenir. */
 window.TEK_KARE_STORE = {
-  mechanic: "Vizörde bekle ya da hemen çek", // hızlı bilgi: ana mekanik
   duration: "",           // hızlı bilgi: oyun süresi, örn: "15-20 dk" (boşsa gizli)
   endings: "",            // hızlı bilgi: kaç son var, örn: "2" (boşsa gizli)
   version: "",            // örn: "v0.1"

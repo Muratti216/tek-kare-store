@@ -7,6 +7,7 @@
 <meta name="description" content="Tek Kare: mükemmeliyetçilik üzerine birinci şahıs psikolojik gerilim oyunu. Çek. Kusurlu da olsa.">
 <meta property="og:title" content="Tek Kare">
 <meta property="og:description" content="Mükemmeliyetçilik üzerine birinci şahıs psikolojik gerilim oyunu. Çek. Kusurlu da olsa.">
+<link rel="icon" href="assets/TekKare-removebg-preview.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Nunito+Sans:wght@400;600;700&display=swap">
 <style>
@@ -121,7 +122,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
       <div class="thumbs" id="thumbs"></div>
     </div>
     <aside class="side">
-      <div class="polaroid tilt-r"><div class="hdr" id="hdr"><span class="ph">Kapak görseli yakında</span></div><div class="cap">Tek Kare</div></div>
+      <div class="hdr" id="hdr"><span class="ph">Kapak görseli yakında</span></div>
       <p>Deniz, dedesiyle geçirdiği anıları yalnızca bir polaroidin vizöründe görebilir. Kare netleşene kadar bekle ya da öteki benliğin yetişmeden kusurlu da olsa çek.</p>
       <div class="facts" id="facts"></div>
       <div class="info">
@@ -231,9 +232,10 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
   /* Üst bilgi */
   $('buyMeta').textContent = 'Ücretsiz · Windows' + (C.version ? ' · ' + C.version : '');
   if (C.headerImage) $('hdr').replaceChildren(el('img', {src:C.headerImage, alt:'Tek Kare'}));
-  [['Ana mekanik', C.mechanic], ['Bakış', 'Birinci şahıs'], ['Süre', C.duration], ['Son sayısı', C.endings]].forEach(f => {
+  [['Süre', C.duration], ['Son sayısı', C.endings]].forEach(f => {
     if (f[1]) $('facts').append(el('div', {}, [el('span', {className:'fl', textContent:f[0]}), el('span', {className:'fv', textContent:f[1]})]));
   });
+  if (!$('facts').children.length) $('facts').classList.add('hide');
   if (C.aboutImage) { const i = $('aboutImg'); i.src = C.aboutImage; i.style.display = 'block'; }
 
   /* İndir */
