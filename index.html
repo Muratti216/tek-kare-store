@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tek Kare – Mağaza sayfası</title>
+<meta name="description" content="Tek Kare: mükemmeliyetçilik üzerine birinci şahıs psikolojik gerilim oyunu. Çek. Kusurlu da olsa.">
+<meta property="og:title" content="Tek Kare">
+<meta property="og:description" content="Mükemmeliyetçilik üzerine birinci şahıs psikolojik gerilim oyunu. Çek. Kusurlu da olsa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#14101B;color:#F3EBDD;font:16px/1.5 'Nunito Sans',system-ui,sans-serif}
+a{color:#F2A45C}a:hover{color:#FFC890}
+h1,h2,h3{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:#0F0C14;border-bottom:1px solid #3A2F45}
+header .wrap{padding-top:14px;padding-bottom:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:'Grandstander',sans-serif;font-weight:800;font-size:24px;color:#F3EBDD;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:24px;font-size:15px;font-weight:600}
+nav a{color:#D8CEDF;text-decoration:none}nav a:hover{color:#F2A45C}
+main.wrap{padding-top:40px;padding-bottom:64px;display:flex;flex-direction:column;gap:32px}
+.crumb{margin:0;font-size:14px;color:#B9AEC2}
+h1{font-family:'Grandstander',sans-serif;font-weight:800;font-size:44px;line-height:1.1}
+.hero{display:flex;flex-wrap:wrap;gap:24px;background:#221A2B;border:1px solid #3A2F45;border-radius:12px;padding:20px}
+.viewer{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.stage{position:relative;width:100%;aspect-ratio:16/9;background:#0F0C14;border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#B9AEC2;font-size:15px}
+.stage img,.stage video,.stage iframe{width:100%;height:100%;border:0;object-fit:cover;display:block}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(15,12,20,.35);border:0;cursor:pointer;color:#fff}
+.play span{width:72px;height:72px;border-radius:50%;background:#F2A45C;color:#1A1220;display:flex;align-items:center;justify-content:center;transition:transform .15s}
+.play:hover span{transform:scale(1.08)}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:56px;border:0;border-radius:6px;background:rgba(15,12,20,.7);color:#F3EBDD;font-size:22px;cursor:pointer}
+.arrow:hover{background:#F2A45C;color:#1A1220}.arrow.l{left:8px}.arrow.r{right:8px}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.thumb{position:relative;aspect-ratio:16/9;border:2px solid transparent;border-radius:6px;padding:0;overflow:hidden;background:#2D2338;cursor:pointer;color:#F3EBDD;font:inherit;font-size:12px}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb.on{border-color:#F2A45C}
+.thumb .tag{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(15,12,20,.45);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;border:0;background:#3A2F45;color:#F3EBDD;text-decoration:none;font:inherit;font-weight:600;cursor:pointer}
+.btn:hover{background:#4a3c58;color:#F3EBDD}
+.btn.pri{background:#F2A45C;color:#1A1220;font-weight:700;padding:0 22px}
+.btn.pri:hover{background:#FFC890;color:#1A1220}
+.btn[aria-disabled=true]{opacity:.55;cursor:default;pointer-events:none}
+.btn.on{background:#2D2338;outline:2px solid #F2A45C}
+.side{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.hdr{width:100%;aspect-ratio:920/430;background:#0F0C14;border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-family:'Grandstander',sans-serif;font-weight:800;font-size:34px;color:#F2A45C}
+.hdr img{width:100%;height:100%;object-fit:cover}
+.side p{margin:0;font-size:15px;color:#E4DAEA}
+.info{display:grid;grid-template-columns:120px minmax(0,1fr);gap:6px 12px;font-size:14px}
+.info>span:nth-child(odd){color:#B9AEC2}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:4px 10px;border-radius:6px;background:#3A2F45}
+.muted{color:#B9AEC2}.small{font-size:13px}
+.cols{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
+.left{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:32px}
+.right{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.buy{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:#2D2338;border:1px solid #3A2F45;border-radius:12px;padding:20px 24px}
+.buy h2{font-family:'Grandstander',sans-serif;font-weight:600;font-size:22px}
+.buy .btns{display:flex;flex-wrap:wrap;gap:10px}
+section.blk{display:flex;flex-direction:column;gap:14px}
+.sec{margin:0;padding-bottom:8px;border-bottom:1px solid #3A2F45;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#B9AEC2}
+section.blk p{margin:0;color:#E4DAEA}
+.slogan{font-family:'Grandstander',sans-serif;font-weight:600;font-size:26px;color:#F2A45C!important}
+.about-img{width:100%;border-radius:8px;display:none}
+h3.sub{font-family:'Grandstander',sans-serif;font-weight:600;font-size:20px;margin-top:8px}
+ul.feat{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;color:#E4DAEA}
+ul.feat b{color:#F3EBDD}
+.req{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;font-size:14px}
+.req div{display:flex;flex-direction:column;gap:4px}.req b{font-size:15px}
+.req .k{color:#B9AEC2}
+.card{background:#221A2B;border:1px solid #3A2F45;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.card h3{margin:0 0 4px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#B9AEC2}
+.lang{display:grid;grid-template-columns:minmax(0,1fr) repeat(2,64px);gap:6px}
+.lang .c{text-align:center}.ok{color:#F2A45C}
+footer{border-top:1px solid #3A2F45;background:#0F0C14}
+footer p{margin:0 auto;padding:20px 24px;max-width:1120px;font-size:13px;color:#B9AEC2}
+.hide{display:none!important}
+@media (max-width:640px){h1{font-size:34px}.req{grid-template-columns:1fr}nav{gap:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#ust">Tek Kare</a>
+  <nav>
+    <a href="#hakkinda">Hakkında</a>
+    <a href="#gereksinim">Sistem gereksinimleri</a>
+    <a href="#ekip">Ekip</a>
+    <a href="#" id="navFeedback" class="hide" target="_blank" rel="noopener noreferrer">Geri bildirim</a>
+  </nav>
+</div></header>
+
+<main class="wrap" id="ust">
+  <div style="display:flex;flex-direction:column;gap:4px">
+    <p class="crumb">Tüm oyunlar › Psikolojik gerilim › Tek Kare</p>
+    <h1>Tek Kare</h1>
+  </div>
+
+  <section class="hero">
+    <div class="viewer">
+      <div class="stage" id="stage"></div>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+    <aside class="side">
+      <div class="hdr hide" id="hdr"></div>
+      <p>Deniz, dedesiyle geçirdiği anıları yalnızca bir polaroidin vizöründe görebilir. Kare netleşene kadar bekle ya da öteki benliğin yetişmeden kusurlu da olsa çek.</p>
+      <div class="info">
+        <span>Değerlendirmeler</span><span>Henüz değerlendirme yok</span>
+        <span>Çıkış tarihi</span><span>Yakında</span>
+        <span>Geliştirici</span><a href="#ekip">Locus Tuta</a>
+        <span>Yayıncı</span><span>BU, BETA BU</span>
+      </div>
+      <div>
+        <span class="muted small">Bu oyun için kullanıcı etiketleri:</span>
+        <div class="tags" style="margin-top:6px">
+          <span>Psikolojik gerilim</span><span>Fotoğrafçılık</span><span>Birinci şahıs</span>
+          <span>Atmosferik</span><span>Hikâye odaklı</span><span>Tek oyunculu</span>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <div class="cols">
+    <div class="left">
+      <section class="buy">
+        <div>
+          <h2>Tek Kare – Dikey kesit</h2>
+          <span class="muted" style="font-size:14px" id="buyMeta">Ücretsiz · Windows</span>
+        </div>
+        <div class="btns">
+          <button class="btn" id="wish" type="button" aria-pressed="false">İstek listesine ekle</button>
+          <a class="btn pri" id="dl" href="#" aria-disabled="true">Yakında</a>
+        </div>
+      </section>
+
+      <section class="blk" id="hakkinda">
+        <h2 class="sec">Bu oyun hakkında</h2>
+        <p class="slogan">Çek. Kusurlu da olsa.</p>
+        <p>Tek Kare, mükemmeliyetçilik üzerine birinci şahıs bir psikolojik gerilim oyunu. Deniz, dedesinin deniz fenerinin zihnindeki hâlinde, onunla birlikte geçirdiği anıların peşine düşer. Anılar çıplak gözle görünmez; yalnızca eski bir polaroidin vizöründen bakınca belirirler.</p>
+        <p>Vizörde beklersen kare netleşir ve anının tamamını okursun. Ama bu sırada hava kararır ve Deniz'in "daha iyisini bekle" diyen öteki benliği yaklaşır. Hemen çekersen anının bir kısmı eksik kalır, ama kare yine de senindir.</p>
+        <img class="about-img" id="aboutImg" alt="Tek Kare oyun içi görüntü">
+        <h3 class="sub">Öne çıkanlar</h3>
+        <ul class="feat">
+          <li><b>Bekle ya da çek:</b> netlik puan kazandırmaz, anıyı tamamlar. Her karede beklemenin bedelini sen seçersin.</li>
+          <li><b>Gözlerini kapat:</b> sesler boğuklaşır, yalnızca ışıklar sızar ve öteki benlik durur.</li>
+          <li><b>Feneri yanık tut:</b> odun kır, fırını besle, vanayla ışığı döndür.</li>
+          <li><b>Anıları incele:</b> çektiğin her kareyi yakından incele, galeride sakla.</li>
+          <li><b>El boyaması dünya:</b> uçurum, iskele, ev ve fener; deniz kenarında sessiz bir gece.</li>
+        </ul>
+        <p class="muted small">Psyche ve Eros mitinden esinlenmiştir.</p>
+      </section>
+
+      <section class="blk" id="gereksinim">
+        <h2 class="sec">Sistem gereksinimleri</h2>
+        <div class="req" id="req"></div>
+      </section>
+
+      <section class="blk">
+        <h2 class="sec">Oyuncu yorumları</h2>
+        <p class="muted" style="font-size:15px">Henüz yorum yok. Playtest geri bildirim formundan izin alınan gerçek yorumlar buraya eklenecek.</p>
+      </section>
+    </div>
+
+    <aside class="right">
+      <div class="card">
+        <h3>Özellikler</h3>
+        <span style="font-size:15px">Tek oyunculu</span>
+        <span style="font-size:15px">Klavye ve fare</span>
+        <span style="font-size:15px">Ayarlanabilir ses ve fare hassasiyeti</span>
+      </div>
+      <div class="card">
+        <h3>Dil desteği</h3>
+        <div class="lang">
+          <span></span><span class="c muted">Arayüz</span><span class="c muted">Altyazı</span>
+          <span>Türkçe</span><span class="c ok">✓</span><span class="c ok">✓</span>
+          <span>İngilizce</span><span class="c muted">Yakında</span><span class="c muted">Yakında</span>
+        </div>
+      </div>
+      <div class="card" id="ekip">
+        <h3>Ekip</h3>
+        <span><b>Osman Arda Yılmaz</b> · Lead Game Developer</span>
+        <span><b>Nazım Güzel</b> · Co-Game Developer</span>
+        <span><b>Şevval Demir</b> · Game Artist</span>
+        <span><b>Mert Kaya Gürler</b> · Narrative, Level &amp; Audio Designer</span>
+        <span><b>Murat Can Sarıyıldız</b> · Product Manager, Game, Narrative, Level &amp; Audio Designer</span>
+        <span class="muted" style="margin-top:4px">Psikolojik danışmanlık: İlayda Sezen</span>
+      </div>
+      <div class="card" style="font-size:15px">
+        <h3>Bağlantılar</h3>
+        <a href="#" id="lnkFeedback" class="hide" target="_blank" rel="noopener noreferrer">Geri bildirim formu</a>
+        <a href="#" id="lnkTiktok" class="hide" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="#ust" id="lnkTrailer" class="hide">Fragman</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer><p>İstanbul Beykent Üniversitesi · Dijital Oyun Tasarımı · Oyun Geliştirme dersi öğrenci projesi. Bu sayfa ekibin kendi tanıtım sayfasıdır; herhangi bir mağazayla bağlantılı değildir.</p></footer>
+
+<script src="config.js"></script>
+<script>
+(function(){
+  const C = window.TEK_KARE_STORE || {};
+  const $ = id => document.getElementById(id);
+  const el = (tag, props, kids) => { const e = document.createElement(tag); Object.assign(e, props||{}); (kids||[]).forEach(k=>e.append(k)); return e; };
+  const ytId = u => { const m = String(u||'').match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/)([\w-]{11})/); return m ? m[1] : null; };
+  const link = (id, url) => { const a = $(id); if (url) { a.href = url; a.classList.remove('hide'); } };
+
+  /* Bağlantılar */
+  link('navFeedback', C.feedbackUrl); link('lnkFeedback', C.feedbackUrl); link('lnkTiktok', C.tiktokUrl);
+
+  /* Üst bilgi */
+  $('buyMeta').textContent = 'Ücretsiz · Windows' + (C.version ? ' · ' + C.version : '');
+  if (C.headerImage) { $('hdr').replaceChildren(el('img', {src:C.headerImage, alt:'Tek Kare'})); $('hdr').classList.remove('hide'); }
+  if (C.aboutImage) { const i = $('aboutImg'); i.src = C.aboutImage; i.style.display = 'block'; }
+
+  /* İndir */
+  const dl = $('dl');
+  if (C.downloadUrl) { dl.href = C.downloadUrl; dl.textContent = 'Ücretsiz indir'; dl.removeAttribute('aria-disabled'); }
+
+  /* İstek listesi (bu tarayıcıda işaretler; wishlistUrl varsa o linki de açar) */
+  const wish = $('wish'); let wished = false;
+  try { wished = localStorage.getItem('tk-wish') === '1'; } catch(e){}
+  const paintWish = () => { wish.textContent = wished ? 'İstek listende ✓' : 'İstek listesine ekle'; wish.classList.toggle('on', wished); wish.setAttribute('aria-pressed', wished); };
+  paintWish();
+  wish.addEventListener('click', () => {
+    wished = !wished; try { localStorage.setItem('tk-wish', wished ? '1' : '0'); } catch(e){}
+    paintWish();
+    if (wished && C.wishlistUrl) window.open(C.wishlistUrl, '_blank', 'noopener');
+  });
+
+  /* Medya galerisi: fragman + ekran görüntüleri */
+  const items = [];
+  const yid = ytId(C.youtubeUrl);
+  if (yid || C.localVideo) items.push({type:'trailer', thumb: C.cover || (yid ? 'https://i.ytimg.com/vi/'+yid+'/hqdefault.jpg' : '')});
+  (C.screenshots||[]).forEach((s,i) => items.push({type:'img', src:s, n:i+1}));
+  const stage = $('stage'), thumbs = $('thumbs'); let cur = 0;
+
+  function playTrailer(useLocal){
+    stage.replaceChildren();
+    if (yid && !useLocal) {
+      stage.append(el('iframe', {src:'https://www.youtube-nocookie.com/embed/'+yid+'?autoplay=1', title:'Tek Kare fragmanı', allowFullscreen:true,
+        allow:'autoplay; encrypted-media; picture-in-picture; fullscreen'}));
+      if (C.localVideo) {
+        const fb = el('button', {type:'button', className:'btn', textContent:'Video açılmıyor mu? Yedek videoyu oynat'});
+        fb.style.cssText = 'position:absolute;right:8px;bottom:8px;min-height:34px;font-size:13px;padding:0 12px';
+        fb.onclick = () => playTrailer(true); stage.append(fb);
+      }
+    } else if (C.localVideo) {
+      const v = el('video', {src:C.localVideo, controls:true, autoplay:true}); if (C.cover) v.poster = C.cover; stage.append(v);
+    }
+  }
+  function show(i){
+    cur = (i + items.length) % items.length; const it = items[cur];
+    stage.replaceChildren();
+    if (it.type === 'img') stage.append(el('img', {src:it.src, alt:'Ekran görüntüsü '+it.n}));
+    else {
+      if (it.thumb) stage.append(el('img', {src:it.thumb, alt:'Fragman kapağı'}));
+      const p = el('button', {className:'play', type:'button', ariaLabel:'Fragmanı oynat'}, [el('span', {textContent:'▶'})]);
+      p.firstChild.style.fontSize = '28px'; p.onclick = () => playTrailer(false); stage.append(p);
+    }
+    if (items.length > 1) {
+      const l = el('button', {className:'arrow l', type:'button', ariaLabel:'Önceki', textContent:'‹'}); l.onclick = () => show(cur-1);
+      const r = el('button', {className:'arrow r', type:'button', ariaLabel:'Sonraki', textContent:'›'}); r.onclick = () => show(cur+1);
+      stage.append(l, r);
+    }
+    [...thumbs.children].forEach((t,k) => t.classList.toggle('on', k === cur));
+  }
+  if (!items.length) {
+    stage.textContent = 'Fragman ve ekran görüntüleri yakında.';
+  } else {
+    items.forEach((it,i) => {
+      const b = el('button', {className:'thumb', type:'button', ariaLabel: it.type==='img' ? 'Ekran '+it.n : 'Fragman'});
+      const src = it.type==='img' ? it.src : it.thumb;
+      if (src) b.append(el('img', {src, alt:''}));
+      if (it.type==='trailer') b.append(el('span', {className:'tag', textContent:'▶ Fragman'}));
+      b.onclick = () => show(i); thumbs.append(b);
+    });
+    show(0);
+    if (items[0].type === 'trailer') { const t = $('lnkTrailer'); t.classList.remove('hide'); t.onclick = () => { show(0); playTrailer(false); }; }
+  }
+
+  /* Sistem gereksinimleri */
+  const labels = {os:'İşletim sistemi', cpu:'İşlemci', ram:'Bellek', gpu:'Ekran kartı', storage:'Depolama'};
+  const block = (title, r) => {
+    const d = el('div', {}, [el('b', {textContent:title})]);
+    Object.keys(labels).forEach(k => { if (r && r[k]) d.append(el('span', {}, [el('span', {className:'k', textContent:labels[k]+': '}), r[k]])); });
+    return d;
+  };
+  const rq = C.requirements || {};
+  $('req').append(block('En düşük', rq.min), block('Önerilen', rq.rec));
+})();
+</script>
+</body>
+</html>
