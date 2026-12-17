@@ -9,7 +9,7 @@
 <meta property="og:description" content="Mükemmeliyetçilik üzerine birinci şahıs psikolojik gerilim oyunu. Çek. Kusurlu da olsa.">
 <link rel="icon" href="assets/TekKare-removebg-preview.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Nunito+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Cormorant+Garamond:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -67,13 +67,14 @@ section.blk p{margin:0;color:#F6EFE4}
 .about-img{width:100%;border-radius:8px;display:none}
 .about-gif{width:100%;border-radius:8px;display:block}
 /* Bölüm bantları (çizim gelene kadar yazıyla): krem kâğıt, el yazısı başlık, altında polaroid çizgisi */
-.bant{position:relative;margin-top:18px;padding:18px 16px 22px;background:#F3EBDD;border-radius:4px;box-shadow:0 6px 18px rgba(0,0,0,.35);text-align:center}
-.bant span{font-family:'Grandstander',sans-serif;font-weight:800;font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:#2A2030}
+.bant{position:relative;margin-top:22px;padding:14px 16px;background:linear-gradient(90deg,transparent,#1E1727 15%,#1E1727 85%,transparent);border-top:1px solid #3A2F45;border-bottom:1px solid #3A2F45;text-align:center}
+.bant span{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:28px;letter-spacing:.14em;text-transform:uppercase;color:#E9DFCF}
 .bant-logo{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 28px 20px;text-align:left;overflow:hidden}
-.bant-logo span{font-size:52px;letter-spacing:.02em;text-transform:none}
+.bant-logo span{font-family:'Grandstander',sans-serif;font-weight:800;font-size:52px;letter-spacing:.02em;text-transform:none;color:#F3EBDD}
 .bant-logo img{height:128px;width:auto;margin:-6px 0 -14px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35));transform:rotate(4deg)}
 @media (max-width:640px){.bant-logo span{font-size:36px}.bant-logo img{height:88px}}
-.bant::after{content:"";position:absolute;left:12%;right:12%;bottom:10px;height:2px;background:linear-gradient(90deg,transparent,#B98A5E 20%,#B98A5E 80%,transparent)}
+.bant::after{content:"";position:absolute;left:50%;bottom:-1px;width:64px;height:2px;margin-left:-32px;background:#F2A45C}
+.bant-logo::after{display:none}
 .stage img,.about-img,.about-gif{cursor:zoom-in}
 /* Büyük görüntü: 1. tık büyük, 2. tık tam ekran, dışına tık / Esc kapat */
 .lb{position:fixed;inset:0;z-index:60;background:rgba(10,8,14,.92);display:none;align-items:center;justify-content:center;padding:3vh 3vw}
