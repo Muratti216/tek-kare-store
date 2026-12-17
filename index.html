@@ -66,6 +66,10 @@ section.blk p{margin:0;color:#F6EFE4}
 .slogan{font-family:'Grandstander',sans-serif;font-weight:600;font-size:26px;color:#F2A45C!important}
 .about-img{width:100%;border-radius:8px;display:none}
 .about-gif{width:100%;border-radius:8px;display:block}
+/* Bölüm bantları (çizim gelene kadar yazıyla): krem kâğıt, el yazısı başlık, altında polaroid çizgisi */
+.bant{position:relative;margin-top:18px;padding:18px 16px 22px;background:#F3EBDD;border-radius:4px;box-shadow:0 6px 18px rgba(0,0,0,.35);text-align:center}
+.bant span{font-family:'Grandstander',sans-serif;font-weight:800;font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:#2A2030}
+.bant::after{content:"";position:absolute;left:12%;right:12%;bottom:10px;height:2px;background:linear-gradient(90deg,transparent,#B98A5E 20%,#B98A5E 80%,transparent)}
 .stage img,.about-img,.about-gif{cursor:zoom-in}
 /* Büyük görüntü: 1. tık büyük, 2. tık tam ekran, dışına tık / Esc kapat */
 .lb{position:fixed;inset:0;z-index:60;background:rgba(10,8,14,.92);display:none;align-items:center;justify-content:center;padding:3vh 3vw}
@@ -165,22 +169,27 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
       <section class="blk" id="hakkinda">
         <h2 class="sec">Bu oyun hakkında</h2>
         <p class="slogan">Çek. Kusurlu da olsa.</p>
-        <p>Deniz, dedesinin deniz fenerinin zihnindeki hâlinde, onunla birlikte geçirdiği anıların peşine düşer. Anılar çıplak gözle görünmez; yalnızca eski bir polaroidin vizöründen bakınca belirirler.</p>
+        <p>Deniz, dedesinin deniz fenerine döner ve onunla geçirdiği anıları eski bir polaroidle yeniden bulur. Tek Kare, mükemmeliyetçiliği konu alan, birinci şahıs bir psikolojik gerilim oyunu.</p>
         <img class="about-img" id="aboutImg" alt="Vizörden bakınca beliren anı" loading="lazy">
-        <p>Vizörde beklersen kare netleşir ve anının tamamını okursun. Ama bu sırada hava kararır ve Deniz'in "daha iyisini bekle" diyen öteki benliği yaklaşır. Hemen çekersen anının bir kısmı eksik kalır, ama kare yine de senindir.</p>
+
+        <div class="bant"><span>Vizörden bak</span></div>
+        <p>Anılar çıplak gözle görünmez; yalnızca kameranın vizöründen bakınca belirirler. Kadraja al, kareyi çek, baskıyı albümüne koy.</p>
+
+        <div class="bant"><span>Öteki benlik yaklaşıyor</span></div>
         <img class="about-gif" src="assets/tekkare_siluet.gif" alt="Vizörde beliren siluet" loading="lazy">
-        <p>Tek Kare, mükemmeliyetçiliği konu alan, birinci şahıs gözünden oynanan bir psikolojik gerilim oyunu.</p>
+        <p>Vizörde beklersen kare netleşir ve anının tamamını okursun. Ama bu sırada hava kararır ve Deniz'in "daha iyisini bekle" diyen öteki benliği yaklaşır. Hemen çekersen anının bir kısmı eksik kalır, ama kare yine de senindir. Gözlerini kapatırsan sesler boğuklaşır, yalnızca ışıklar sızar ve öteki benlik durur.</p>
+
+        <div class="bant"><span>Uçurumu keşfet</span></div>
         <img class="about-gif" src="assets/tekkare_ilk_kadraj.gif" alt="Uçurumdaki yarıktan fenere çıkış" loading="lazy">
-        <h3 class="sub">Öne çıkanlar</h3>
-        <ul class="feat">
-          <li><b>Bekle ya da çek:</b> netlik puan kazandırmaz, anıyı tamamlar. Her karede beklemenin bedelini sen seçersin.</li>
-          <li><b>Gözlerini kapat:</b> sesler boğuklaşır, yalnızca ışıklar sızar ve öteki benlik durur.</li>
-          <li><b>Feneri yanık tut:</b> odun kır, fırını besle, vanayla ışığı döndür.</li>
-          <li><b>Anıları incele:</b> çektiğin her kareyi yakından incele, galeride sakla.</li>
-          <li><b>El boyaması dünya:</b> uçurum, iskele, ev ve fener; deniz kenarında sessiz bir gece.</li>
-          <li><b>Dedenin oltası:</b> kıyıdan denize olta at, bekle, çek.</li>
-        </ul>
+        <p>İskeleden uçurumdaki yarığa, oradan fenere ve bekçi evine. Her köşede dedeyle geçen bir günün izi var.</p>
+
+        <div class="bant"><span>Feneri yanık tut</span></div>
+        <img class="about-gif" src="assets/ekran5.jpg" alt="Deponun dibinde fırın ve vana" loading="lazy">
+        <p>Odun kır, fırını besle, vanayı doğru anda bırakıp ışığı döndür. Fener sönerse karanlık hızla gelir.</p>
+
+        <div class="bant"><span>Dedenin oltası</span></div>
         <img class="about-gif" src="assets/tekkare_olta.gif" alt="Dedenin oltasıyla balık tutma" loading="lazy">
+        <p>Kıyıdan denize olta at, şamandırayı izle, vurunca çek.</p>
         <p class="muted small">Psyche ve Eros mitinden esinlenmiştir.</p>
       </section>
 
