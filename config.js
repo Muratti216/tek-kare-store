@@ -7,8 +7,8 @@ window.TEK_KARE_STORE = {
   downloadUrl: "",        // build'in indirme linki (hazır olunca)
   feedbackUrl: "",        // geri bildirim formu linki
   tiktokUrl: "",          // TikTok / Instagram linki
-  reviewFormUrl: "",      // "İnceleme yaz" düğmesi: Google Form linki
-  reviewsCsvUrl: "",      // formun yanıt tablosu, "Web'de yayınla > CSV" linki (pub?output=csv)
+  reviewFormUrl: "https://forms.gle/eXd7EGU3PBMCfnfo6",      // "İnceleme yaz" düğmesi: Google Form linki
+  reviewsCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRJOoKf6Csmw9TRuCxU63Y-Ue37FwBtf0VyYcZ50XuvSCQLbPNISBv4ScO2FMKzAZmORTGBWZhMC4jo/pub?gid=860616297&single=true&output=csv",      // formun yanıt tablosu, "Web'de yayınla > CSV" linki (pub?output=csv)
 
   youtubeUrl: "",         // fragman: YouTube linki (asıl kaynak)
   localVideo: "",         // yedek video, örn: "assets/fragman.mp4" (100 MB altı)
