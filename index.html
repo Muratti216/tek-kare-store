@@ -9,7 +9,7 @@
 <meta property="og:description" content="Mükemmeliyetçilik üzerine birinci şahıs psikolojik gerilim oyunu. Çek. Kusurlu da olsa.">
 <link rel="icon" href="assets/TekKare-removebg-preview.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Cormorant+Garamond:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Caveat:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -67,14 +67,22 @@ section.blk p{margin:0;color:#F6EFE4}
 .about-img{width:100%;border-radius:8px;display:none}
 .about-gif{width:100%;border-radius:8px;display:block}
 /* Bölüm bantları (çizim gelene kadar yazıyla): krem kâğıt, el yazısı başlık, altında polaroid çizgisi */
-.bant{position:relative;margin-top:22px;padding:14px 16px;background:linear-gradient(90deg,transparent,#1E1727 15%,#1E1727 85%,transparent);border-top:1px solid #3A2F45;border-bottom:1px solid #3A2F45;text-align:center}
-.bant span{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:28px;letter-spacing:.14em;text-transform:uppercase;color:#E9DFCF}
+.bant{position:relative;margin:26px auto 4px;width:fit-content;max-width:100%;padding:6px 34px 8px;background:#F3EBDD;border-radius:3px;box-shadow:0 6px 16px rgba(0,0,0,.35);text-align:center;transform:rotate(-1.2deg)}
+.bant span{font-family:'Caveat',cursive;font-weight:700;font-size:36px;line-height:1.2;color:#2B2240}
+section .bant:nth-of-type(even){transform:rotate(1deg)}
 .bant-logo{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 28px 20px;text-align:left;overflow:hidden}
 .bant-logo span{font-family:'Grandstander',sans-serif;font-weight:800;font-size:52px;letter-spacing:.02em;text-transform:none;color:#F3EBDD}
 .bant-logo img{height:128px;width:auto;margin:-6px 0 -14px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35));transform:rotate(4deg)}
 @media (max-width:640px){.bant-logo span{font-size:36px}.bant-logo img{height:88px}}
-.bant::after{content:"";position:absolute;left:50%;bottom:-1px;width:64px;height:2px;margin-left:-32px;background:#F2A45C}
-.bant-logo::after{display:none}
+.bant-logo{width:auto;transform:none;margin-top:18px}
+.bant-logo span{color:#2A2030}
+/* Oyuncu incelemeleri */
+.rv-ozet{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.rv-ozet b{font-size:18px}.rv-pos{color:#66C0F4}.rv-mix{color:#B9A074}.rv-neg{color:#E07A6A}
+.rv{background:#221A2B;border:1px solid #3A2F45;border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.rv .ust{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:#D6CDDF}
+.rv .tav{font-weight:700;font-size:15.5px}.rv p{margin:0;font-size:15.5px;color:#F6EFE4;white-space:pre-line}
+.rv-list{display:flex;flex-direction:column;gap:12px}
 .stage img,.about-img,.about-gif{cursor:zoom-in}
 /* Büyük görüntü: 1. tık büyük, 2. tık tam ekran, dışına tık / Esc kapat */
 .lb{position:fixed;inset:0;z-index:60;background:rgba(10,8,14,.92);display:none;align-items:center;justify-content:center;padding:3vh 3vw}
@@ -178,6 +186,10 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
         <p>Deniz, dedesinin deniz fenerine döner ve onunla geçirdiği anıları eski bir polaroidle yeniden bulur. Tek Kare, mükemmeliyetçiliği konu alan, birinci şahıs bir psikolojik gerilim oyunu.</p>
         <img class="about-img" id="aboutImg" alt="Vizörden bakınca beliren anı" loading="lazy">
 
+        <div class="bant"><span>Dedenin oltası</span></div>
+        <img class="about-gif" src="assets/tekkare_olta.gif" alt="Dedenin oltasıyla balık tutma" loading="lazy">
+        <p>Kıyıdan denize olta at, şamandırayı izle, vurunca çek.</p>
+
         <div class="bant"><span>Vizörden bak</span></div>
         <img class="about-gif" src="assets/tekkare_vizor_ani.gif" alt="Vizörde beliren olta anısı" loading="lazy">
         <p>Anılar çıplak gözle görünmez; yalnızca kameranın vizöründen bakınca belirirler. Kadraja al, kareyi çek, baskıyı albümüne koy.</p>
@@ -195,9 +207,6 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
         <img class="about-gif" src="assets/tekkare_firin_vana.gif" alt="Fırına odun atma ve vana mini oyunu" loading="lazy">
         <p>Odun kır, fırını besle, vanayı kırmızı alanda bırakıp ışığı döndür. Fener sönerse karanlık hızla gelir.</p>
 
-        <div class="bant"><span>Dedenin oltası</span></div>
-        <img class="about-gif" src="assets/tekkare_olta.gif" alt="Dedenin oltasıyla balık tutma" loading="lazy">
-        <p>Kıyıdan denize olta at, şamandırayı izle, vurunca çek.</p>
         <p class="muted small">Psyche ve Eros mitinden esinlenmiştir.</p>
       </section>
 
@@ -207,8 +216,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
       </section>
 
       <section class="blk">
-        <h2 class="sec">Oyuncu yorumları</h2>
-        <p class="muted" style="font-size:15px">Henüz yorum yok. Playtest geri bildirim formundan izin alınan gerçek yorumlar buraya eklenecek.</p>
+        <h2 class="sec">Oyuncu incelemeleri</h2>
+        <div class="rv-ozet"><span id="rvOzet" class="muted" style="font-size:15px">Henüz inceleme yok.</span>
+          <a class="btn pri" id="rvYaz" target="_blank" rel="noopener" hidden>İnceleme yaz</a></div>
+        <p class="muted small" style="margin:0">Oynadıysan anonim olarak puanını ve görüşünü bırak. İncelemeler kontrol edildikten sonra burada yayınlanır.</p>
+        <div class="rv-list" id="rvList"></div>
       </section>
     </div>
 
@@ -217,6 +229,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
         <h3>Özellikler</h3>
         <span style="font-size:15px">Tek oyunculu</span>
         <span style="font-size:15px">Klavye ve fare</span>
+        <span style="font-size:15px">Tam Xbox kontrolcü desteği</span>
         <span style="font-size:15px">Ayarlanabilir ses ve fare hassasiyeti</span>
       </div>
       <div class="card">
@@ -253,6 +266,52 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
 <script>
 (function(){
   const C = window.TEK_KARE_STORE || {};
+  // Oyuncu incelemeleri: Google Form yanıt tablosu (CSV). Başlıklar anahtar kelimeyle bulunur:
+  // "tavsiye" (Evet/Hayır), "puan" (1-5), "yorum"/"görüş", "ad", "onay" (doluysa yayınlanır).
+  function csvOku(t) {
+    const satir = [], hucre = []; let h = '', q = false, row = [];
+    for (let i = 0; i < t.length; i++) {
+      const ch = t[i];
+      if (q) { if (ch === '"') { if (t[i + 1] === '"') { h += '"'; i++; } else q = false; } else h += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === ',') { row.push(h); h = ''; }
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && t[i + 1] === '\n') i++; row.push(h); h = ''; satir.push(row); row = []; }
+      else h += ch;
+    }
+    if (h || row.length) { row.push(h); satir.push(row); }
+    return satir.filter(r => r.some(x => x.trim()));
+  }
+  async function incelemeler() {
+    const yaz = document.getElementById('rvYaz');
+    if (C.reviewFormUrl) { yaz.href = C.reviewFormUrl; yaz.hidden = false; }
+    if (!C.reviewsCsvUrl) return;
+    let rows; try { rows = csvOku(await (await fetch(C.reviewsCsvUrl, { cache: 'no-store' })).text()); } catch (e) { return; }
+    if (rows.length < 2) return;
+    const bas = rows[0].map(x => x.toLocaleLowerCase('tr'));
+    const bul = (...k) => bas.findIndex(b => k.some(x => b.includes(x)));
+    const iT = bul('tavsiye', 'öneri'), iP = bul('puan'), iY = bul('yorum', 'görüş', 'inceleme'), iA = bul('ad', 'rumuz'), iO = bul('onay'), iZ = bul('zaman');
+    const list = rows.slice(1).filter(r => iO < 0 || (r[iO] || '').trim());
+    if (!list.length) return;
+    const ok = r => { const t = (r[iT] || '').toLocaleLowerCase('tr'); if (iT >= 0 && t) return t.startsWith('evet') || t.includes('öneri'); return Number(r[iP]) >= 4; };
+    const n = list.length, pos = list.filter(ok).length, y = Math.round(pos * 100 / n);
+    const et = y >= 95 && n >= 50 ? 'Son Derece Olumlu' : y >= 80 ? (n >= 50 ? 'Çok Olumlu' : 'Olumlu') : y >= 70 ? 'Çoğunlukla Olumlu' : y >= 40 ? 'Karışık' : y >= 20 ? 'Çoğunlukla Olumsuz' : 'Olumsuz';
+    const sinif = y >= 70 ? 'rv-pos' : y >= 40 ? 'rv-mix' : 'rv-neg';
+    const puanlar = list.map(r => Number(r[iP])).filter(x => x >= 1 && x <= 5);
+    const ort = puanlar.length ? ` · ortalama ${(puanlar.reduce((a, b) => a + b, 0) / puanlar.length).toFixed(1)}/5` : '';
+    document.getElementById('rvOzet').outerHTML = `<span id="rvOzet"><b class="${sinif}">${et}</b> <span class="muted">(${n} inceleme, %${y} olumlu${ort})</span></span>`;
+    const kutu = document.getElementById('rvList');
+    list.slice().reverse().forEach(r => {
+      const d = document.createElement('div'); d.className = 'rv';
+      const ust = document.createElement('div'); ust.className = 'ust';
+      const t = document.createElement('span'); t.className = 'tav ' + (ok(r) ? 'rv-pos' : 'rv-neg');
+      t.textContent = (ok(r) ? '👍 Öneriyor' : '👎 Önermiyor') + (Number(r[iP]) >= 1 ? '  ' + '★'.repeat(Number(r[iP])) + '☆'.repeat(5 - Number(r[iP])) : '');
+      const a = document.createElement('span'); a.textContent = ((iA >= 0 && r[iA].trim()) || 'Anonim oyuncu') + (iZ >= 0 && r[iZ] ? ' · ' + r[iZ].split(' ')[0] : '');
+      ust.append(t, a); d.append(ust);
+      if (iY >= 0 && r[iY].trim()) { const p = document.createElement('p'); p.textContent = r[iY].trim(); d.append(p); }
+      kutu.append(d);
+    });
+  }
+  incelemeler();
   const $ = id => document.getElementById(id);
   const el = (tag, props, kids) => { const e = document.createElement(tag); Object.assign(e, props||{}); (kids||[]).forEach(k=>e.append(k)); return e; };
   const ytId = u => { const m = String(u||'').match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/)([\w-]{11})/); return m ? m[1] : null; };
