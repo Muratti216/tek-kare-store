@@ -69,6 +69,10 @@ section.blk p{margin:0;color:#F6EFE4}
 /* Bölüm bantları (çizim gelene kadar yazıyla): krem kâğıt, el yazısı başlık, altında polaroid çizgisi */
 .bant{position:relative;margin-top:18px;padding:18px 16px 22px;background:#F3EBDD;border-radius:4px;box-shadow:0 6px 18px rgba(0,0,0,.35);text-align:center}
 .bant span{font-family:'Grandstander',sans-serif;font-weight:800;font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:#2A2030}
+.bant-logo{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 28px 20px;text-align:left;overflow:hidden}
+.bant-logo span{font-size:52px;letter-spacing:.02em;text-transform:none}
+.bant-logo img{height:128px;width:auto;margin:-6px 0 -14px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35));transform:rotate(4deg)}
+@media (max-width:640px){.bant-logo span{font-size:36px}.bant-logo img{height:88px}}
 .bant::after{content:"";position:absolute;left:12%;right:12%;bottom:10px;height:2px;background:linear-gradient(90deg,transparent,#B98A5E 20%,#B98A5E 80%,transparent)}
 .stage img,.about-img,.about-gif{cursor:zoom-in}
 /* Büyük görüntü: 1. tık büyük, 2. tık tam ekran, dışına tık / Esc kapat */
@@ -168,11 +172,13 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
 
       <section class="blk" id="hakkinda">
         <h2 class="sec">Bu oyun hakkında</h2>
+        <div class="bant bant-logo"><span>Tek Kare</span><img src="assets/TekKare-removebg-preview.png" alt=""></div>
         <p class="slogan">Çek. Kusurlu da olsa.</p>
         <p>Deniz, dedesinin deniz fenerine döner ve onunla geçirdiği anıları eski bir polaroidle yeniden bulur. Tek Kare, mükemmeliyetçiliği konu alan, birinci şahıs bir psikolojik gerilim oyunu.</p>
         <img class="about-img" id="aboutImg" alt="Vizörden bakınca beliren anı" loading="lazy">
 
         <div class="bant"><span>Vizörden bak</span></div>
+        <img class="about-gif" src="assets/tekkare_vizor_ani.gif" alt="Vizörde beliren olta anısı" loading="lazy">
         <p>Anılar çıplak gözle görünmez; yalnızca kameranın vizöründen bakınca belirirler. Kadraja al, kareyi çek, baskıyı albümüne koy.</p>
 
         <div class="bant"><span>Öteki benlik yaklaşıyor</span></div>
@@ -184,8 +190,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
         <p>İskeleden uçurumdaki yarığa, oradan fenere ve bekçi evine. Her köşede dedeyle geçen bir günün izi var.</p>
 
         <div class="bant"><span>Feneri yanık tut</span></div>
-        <img class="about-gif" src="assets/ekran5.jpg" alt="Deponun dibinde fırın ve vana" loading="lazy">
-        <p>Odun kır, fırını besle, vanayı doğru anda bırakıp ışığı döndür. Fener sönerse karanlık hızla gelir.</p>
+        <img class="about-gif" src="assets/tekkare_odun.gif" alt="Baltayla odun kırma" loading="lazy">
+        <img class="about-gif" src="assets/tekkare_firin_vana.gif" alt="Fırına odun atma ve vana mini oyunu" loading="lazy">
+        <p>Odun kır, fırını besle, vanayı kırmızı alanda bırakıp ışığı döndür. Fener sönerse karanlık hızla gelir.</p>
 
         <div class="bant"><span>Dedenin oltası</span></div>
         <img class="about-gif" src="assets/tekkare_olta.gif" alt="Dedenin oltasıyla balık tutma" loading="lazy">

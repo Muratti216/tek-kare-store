@@ -12,9 +12,8 @@ window.TEK_KARE_STORE = {
   localVideo: "",         // yedek video, örn: "assets/fragman.mp4" (100 MB altı)
   cover: "",              // fragman kapağı, örn: "assets/kapak.jpg" (1920x1080)
   headerImage: "assets/baslik.jpg",        // başlık görseli, örn: "assets/baslik.jpg" (920x430)
-  aboutImage: "assets/tekkare_vizor_ani.gif",         // açıklama görseli / GIF, örn: "assets/aciklama.gif"
-  screenshots: ["assets/ekran1.jpg", "assets/ekran2.jpg", "assets/ekran3.jpg", "assets/ekran4.jpg", "assets/ekran5.jpg",
-                "assets/ekran6.jpg", "assets/ekran7.jpg", "assets/ekran8.jpg", "assets/ekran9.jpg"],        // örn: ["assets/ekran1.jpg", "assets/ekran2.jpg"] (1920x1080)
+  aboutImage: "assets/tekkare_vizor_mektup.gif",         // açıklama görseli / GIF, örn: "assets/aciklama.gif"
+  screenshots: ["assets/ekran1.jpg", "assets/ekran2.jpg", "assets/ekran3.jpg", "assets/ekran4.jpg", "assets/ekran5.jpg", "assets/ekran6.jpg", "assets/ekran7.jpg", "assets/ekran8.jpg", "assets/ekran9.jpg", "assets/ekran10.jpg", "assets/ekran11.jpg", "assets/ekran12.jpg", "assets/ekran13.jpg"],        // örn: ["assets/ekran1.jpg", "assets/ekran2.jpg"] (1920x1080)
 
   requirements: {         // boş bırakılan satırlar gizlenir
     min: { os: "Windows 10 64-bit", cpu: "", ram: "", gpu: "", storage: "" },
