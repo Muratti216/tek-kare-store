@@ -3,8 +3,8 @@
 window.TEK_KARE_STORE = {
   duration: "",           // hızlı bilgi: oyun süresi, örn: "15-20 dk" (boşsa gizli)
   endings: "",            // hızlı bilgi: kaç son var, örn: "2" (boşsa gizli)
-  version: "",            // örn: "v0.1"
-  downloadUrl: "",        // build'in indirme linki (hazır olunca)
+  version: "v0.4",            // örn: "v0.1"
+  downloadUrl: "https://github.com/Muratti216/tek-kare-store/releases/download/v0.4/TekKare-v0.4.zip",        // build'in indirme linki (hazır olunca)
   feedbackUrl: "",        // geri bildirim formu linki
   tiktokUrl: "",          // TikTok / Instagram linki
   reviewFormUrl: "https://forms.gle/eXd7EGU3PBMCfnfo6",      // "İnceleme yaz" düğmesi: Google Form linki
