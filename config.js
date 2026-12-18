@@ -15,7 +15,7 @@ window.TEK_KARE_STORE = {
   cover: "",              // fragman kapağı, örn: "assets/kapak.jpg" (1920x1080)
   headerImage: "assets/baslik.jpg",        // başlık görseli, örn: "assets/baslik.jpg" (920x430)
   aboutImage: "assets/tekkare_vizor_mektup.gif",         // açıklama görseli / GIF, örn: "assets/aciklama.gif"
-  screenshots: ["assets/ekran2.jpg", "assets/ekran4.jpg", "assets/ekran5.jpg", "assets/ekran10.jpg", "assets/ekran7.jpg", "assets/ekran9.jpg", "assets/ekran6.jpg", "assets/ekran8.jpg", "assets/ekran12.jpg"],        // örn: ["assets/ekran1.jpg", "assets/ekran2.jpg"] (1920x1080)
+  screenshots: ["assets/ekran2.jpg", "assets/ekran4.jpg", "assets/ekran5.jpg", "assets/ekran10.jpg", "assets/ekran7.jpg", "assets/ekran9.jpg", "assets/ekran6.jpg", "assets/ekran8.jpg"],        // örn: ["assets/ekran1.jpg", "assets/ekran2.jpg"] (1920x1080)
 
   requirements: {         // boş bırakılan satırlar gizlenir
     min: { os: "Windows 10 64-bit", cpu: "", ram: "", gpu: "", storage: "" },
