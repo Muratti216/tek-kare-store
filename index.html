@@ -14,11 +14,11 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:#14101B;color:#F3EBDD;font:17px/1.6 'Nunito Sans',system-ui,sans-serif}
+body{margin:0;background:#241C2E;color:#F3EBDD;font:17px/1.6 'Nunito Sans',system-ui,sans-serif}
 a{color:#F2A45C}a:hover{color:#FFC890}
 h1,h2,h3{margin:0}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;z-index:10;background:#0F0C14;border-bottom:1px solid #3A2F45}
+header{position:sticky;top:0;z-index:10;background:#1C1625;border-bottom:1px solid #4C3F5A}
 header .wrap{padding-top:14px;padding-bottom:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
 .logo{font-family:'Grandstander',sans-serif;font-weight:800;font-size:24px;color:#F3EBDD;text-decoration:none}
 nav{display:flex;flex-wrap:wrap;gap:24px;font-size:15px;font-weight:600}
@@ -26,42 +26,42 @@ nav a{color:#EDE5F2;text-decoration:none}nav a:hover{color:#F2A45C}
 main.wrap{padding-top:40px;padding-bottom:64px;display:flex;flex-direction:column;gap:32px}
 .crumb{margin:0;font-size:15px;color:#D6CDDF}
 h1{font-family:'Grandstander',sans-serif;font-weight:800;font-size:44px;line-height:1.1}
-.hero{display:flex;flex-wrap:wrap;gap:24px;background:#221A2B;border:1px solid #3A2F45;border-radius:12px;padding:20px}
+.hero{display:flex;flex-wrap:wrap;gap:24px;background:#33283F;border:1px solid #4C3F5A;border-radius:12px;padding:20px}
 .viewer{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:12px}
-.stage{position:relative;width:100%;aspect-ratio:16/9;background:#0F0C14;border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#D6CDDF;font-size:15px}
+.stage{position:relative;width:100%;aspect-ratio:16/9;background:#1C1625;border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#D6CDDF;font-size:15px}
 .stage img,.stage video,.stage iframe{width:100%;height:100%;border:0;object-fit:cover;display:block}
-.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(15,12,20,.35);border:0;cursor:pointer;color:#fff}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(28,22,37,.35);border:0;cursor:pointer;color:#fff}
 .play span{width:72px;height:72px;border-radius:50%;background:#F2A45C;color:#1A1220;display:flex;align-items:center;justify-content:center;transition:transform .15s}
 .play:hover span{transform:scale(1.08)}
-.arrow{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:56px;border:0;border-radius:6px;background:rgba(15,12,20,.7);color:#F3EBDD;font-size:22px;cursor:pointer}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:56px;border:0;border-radius:6px;background:rgba(28,22,37,.7);color:#F3EBDD;font-size:22px;cursor:pointer}
 .arrow:hover{background:#F2A45C;color:#1A1220}.arrow.l{left:8px}.arrow.r{right:8px}
 .thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
-.thumb{position:relative;aspect-ratio:16/9;border:2px solid transparent;border-radius:6px;padding:0;overflow:hidden;background:#2D2338;cursor:pointer;color:#F3EBDD;font:inherit;font-size:12px}
+.thumb{position:relative;aspect-ratio:16/9;border:2px solid transparent;border-radius:6px;padding:0;overflow:hidden;background:#3D3149;cursor:pointer;color:#F3EBDD;font:inherit;font-size:12px}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .thumb.on{border-color:#F2A45C}
-.thumb .tag{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(15,12,20,.45);font-weight:700}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;border:0;background:#3A2F45;color:#F3EBDD;text-decoration:none;font:inherit;font-weight:600;cursor:pointer}
-.btn:hover{background:#4a3c58;color:#F3EBDD}
+.thumb .tag{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(28,22,37,.45);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;border:0;background:#4C3F5A;color:#F3EBDD;text-decoration:none;font:inherit;font-weight:600;cursor:pointer}
+.btn:hover{background:#5C4D6B;color:#F3EBDD}
 .btn.pri{background:#F2A45C;color:#1A1220;font-weight:700;padding:0 22px}
 .btn.pri:hover{background:#FFC890;color:#1A1220}
 .btn[aria-disabled=true]{opacity:.55;cursor:default;pointer-events:none}
 .side{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:14px}
-.hdr{width:100%;aspect-ratio:920/430;background:#0F0C14;border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-family:'Grandstander',sans-serif;font-weight:800;font-size:34px;color:#F2A45C}
+.hdr{width:100%;aspect-ratio:920/430;background:#1C1625;border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-family:'Grandstander',sans-serif;font-weight:800;font-size:34px;color:#F2A45C}
 .hdr img{width:100%;height:100%;object-fit:cover}
 .side p{margin:0;font-size:16.5px;color:#F6EFE4}
 .info{display:grid;grid-template-columns:120px minmax(0,1fr);gap:8px 12px;font-size:15px}
 .info>span:nth-child(odd){color:#D6CDDF}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{font-size:14px;padding:4px 10px;border-radius:6px;background:#3A2F45}
+.tags span{font-size:14px;padding:4px 10px;border-radius:6px;background:#4C3F5A}
 .muted{color:#D6CDDF}.small{font-size:14px}
 .cols{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
 .left{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:32px}
 .right{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:20px}
-.buy{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:#2D2338;border:1px solid #3A2F45;border-radius:12px;padding:20px 24px}
+.buy{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:#3D3149;border:1px solid #4C3F5A;border-radius:12px;padding:20px 24px}
 .buy h2{font-family:'Grandstander',sans-serif;font-weight:600;font-size:22px}
 .buy .btns{display:flex;flex-wrap:wrap;gap:10px}
 section.blk{display:flex;flex-direction:column;gap:14px}
-.sec{margin:0;padding-bottom:8px;border-bottom:1px solid #3A2F45;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#D6CDDF}
+.sec{margin:0;padding-bottom:8px;border-bottom:1px solid #4C3F5A;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#D6CDDF}
 section.blk p{margin:0;color:#F6EFE4}
 .slogan{font-family:'Marck Script',cursive;font-weight:400;font-size:36px;line-height:1.2;color:#F2A45C!important;transform:rotate(-1deg);transform-origin:left center}
 .about-img{width:100%;border-radius:8px;display:none}
@@ -79,7 +79,7 @@ section .bant:nth-of-type(even){transform:rotate(1deg)}
 /* Oyuncu incelemeleri */
 .rv-ozet{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
 .rv-ozet b{font-size:18px}.rv-pos{color:#66C0F4}.rv-mix{color:#B9A074}.rv-neg{color:#E07A6A}
-.rv{background:#221A2B;border:1px solid #3A2F45;border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.rv{background:#33283F;border:1px solid #4C3F5A;border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
 .rv .ust{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:#D6CDDF}
 .rv .tav{font-weight:700;font-size:15.5px}.rv p{margin:0;font-size:15.5px;color:#F6EFE4;white-space:pre-line}
 .rv-list{display:flex;flex-direction:column;gap:12px}
@@ -89,7 +89,7 @@ section .bant:nth-of-type(even){transform:rotate(1deg)}
 .lb.on{display:flex}
 .lb img{max-width:100%;max-height:100%;border-radius:6px;box-shadow:0 18px 50px rgba(0,0,0,.6);cursor:zoom-in}
 .lb img:fullscreen{max-width:none;max-height:none;width:100vw;height:100vh;object-fit:contain;border-radius:0;background:#000;cursor:zoom-out}
-.lb .x{position:absolute;top:14px;right:18px;width:44px;height:44px;border:0;border-radius:50%;background:#3A2F45;color:#F3EBDD;font-size:24px;cursor:pointer}
+.lb .x{position:absolute;top:14px;right:18px;width:44px;height:44px;border:0;border-radius:50%;background:#4C3F5A;color:#F3EBDD;font-size:24px;cursor:pointer}
 .lb .x:hover{background:#F2A45C;color:#1A1220}
 h3.sub{font-family:'Grandstander',sans-serif;font-weight:600;font-size:20px;margin-top:8px}
 ul.feat{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:16.5px;color:#F6EFE4}
@@ -97,14 +97,25 @@ ul.feat b{color:#F3EBDD}
 .req{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;font-size:15.5px}
 .req div{display:flex;flex-direction:column;gap:4px}.req b{font-size:15px}
 .req .k{color:#D6CDDF}
-.card{background:#221A2B;border:1px solid #3A2F45;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:9px;font-size:15.5px}
+.card{background:#33283F;border:1px solid #4C3F5A;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:9px;font-size:15.5px}
 .card h3{margin:0 0 4px;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#D6CDDF}
 .lang{display:grid;grid-template-columns:minmax(0,1fr) repeat(2,64px);gap:6px}
 .lang .c{text-align:center}.ok{color:#F2A45C}
-footer{border-top:1px solid #3A2F45;background:#0F0C14}
+footer{border-top:1px solid #4C3F5A;background:#1C1625}
 footer p{margin:0 auto;padding:20px 24px;max-width:1120px;font-size:13px;color:#D6CDDF}
 .hide{display:none!important}
 @media (max-width:640px){h1{font-size:34px}.req{grid-template-columns:1fr}nav{gap:14px}}
+.dil{display:flex;gap:2px;background:#33283F;border:1px solid #4C3F5A;border-radius:8px;padding:2px}
+.dil button{border:0;background:none;color:#D6CDDF;font:inherit;font-size:13px;font-weight:700;padding:4px 10px;border-radius:6px;cursor:pointer}
+.dil button.on{background:#F2A45C;color:#1A1220}
+/* Güncellemeler (geliştirme günlüğü) */
+.log{display:flex;flex-direction:column;gap:12px}
+.log details{background:#33283F;border:1px solid #4C3F5A;border-radius:10px;padding:12px 16px}
+.log summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;list-style:none}
+.log summary::-webkit-details-marker{display:none}
+.log summary b{font-family:'Grandstander',sans-serif;font-size:18px;color:#F2A45C}
+.log summary .t{font-size:16px;color:#F6EFE4;font-weight:700}.log summary .d{font-size:14px;color:#D6CDDF}
+.log ul{margin:10px 0 2px;padding-left:20px;display:flex;flex-direction:column;gap:5px;font-size:15.5px;color:#F6EFE4}
 
 /* ---- Tek Kare teması ---- */
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.08;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
@@ -119,7 +130,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
 .thumb img{filter:blur(1.5px) brightness(.8);transition:filter .25s}
 .thumb:hover img,.thumb.on img,.thumb:focus-visible img{filter:none}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
-.facts div{background:#2D2338;border-radius:8px;padding:8px 12px;display:flex;flex-direction:column;gap:2px}
+.facts div{background:#3D3149;border-radius:8px;padding:8px 12px;display:flex;flex-direction:column;gap:2px}
 .facts .fl{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:#D6CDDF}
 .facts .fv{font-size:15.5px;font-weight:700;color:#F6EFE4}
 @media (prefers-reduced-motion:reduce){.stage img{animation:none}.polaroid,.thumb img{transition:none}}
@@ -129,16 +140,18 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
 <header><div class="wrap">
   <a class="logo" href="#ust">Tek Kare</a>
   <nav>
-    <a href="#hakkinda">Hakkında</a>
-    <a href="#gereksinim">Sistem gereksinimleri</a>
-    <a href="#ekip">Ekip</a>
-    <a href="#" id="navFeedback" class="hide" target="_blank" rel="noopener noreferrer">Geri bildirim</a>
+    <a href="#hakkinda" data-t="nav.about">Hakkında</a>
+    <a href="#gereksinim" data-t="nav.req">Sistem gereksinimleri</a>
+    <a href="#guncellemeler" data-t="nav.log">Güncellemeler</a>
+    <a href="#ekip" data-t="nav.team">Ekip</a>
+    <a href="#" id="navFeedback" class="hide" target="_blank" rel="noopener noreferrer" data-t="nav.feedback">Geri bildirim</a>
+    <span class="dil" role="group" aria-label="Dil / Language"><button type="button" data-dil="tr">TR</button><button type="button" data-dil="en">EN</button></span>
   </nav>
 </div></header>
 
 <main class="wrap" id="ust">
   <div style="display:flex;flex-direction:column;gap:4px">
-    <p class="crumb">Tüm oyunlar › Psikolojik gerilim › Tek Kare</p>
+    <p data-t="crumb" class="crumb">Tüm oyunlar › Psikolojik gerilim › Tek Kare</p>
     <h1>Tek Kare</h1>
   </div>
 
@@ -148,20 +161,20 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
       <div class="thumbs" id="thumbs"></div>
     </div>
     <aside class="side">
-      <div class="hdr" id="hdr"><span class="ph">Kapak görseli yakında</span></div>
-      <p>Deniz, dedesiyle geçirdiği anıları yalnızca bir polaroidin vizöründe görebilir. Kare netleşene kadar bekle ya da öteki benliğin yetişmeden kusurlu da olsa çek.</p>
+      <div class="hdr" id="hdr"><span data-t="hdr.ph" class="ph">Kapak görseli yakında</span></div>
+      <p data-t="side.desc">Deniz, dedesiyle geçirdiği anıları yalnızca bir polaroidin vizöründe görebilir. Kare netleşene kadar bekle ya da öteki benliğin yetişmeden kusurlu da olsa çek.</p>
       <div class="facts" id="facts"></div>
       <div class="info">
-        <span>Değerlendirmeler</span><span>Henüz değerlendirme yok</span>
-        <span>Çıkış tarihi</span><span>Yakında</span>
-        <span>Geliştirici</span><a href="#ekip">Locus Tuta</a>
-        <span>Yayıncı</span><span>BU, BETA BU</span>
+        <span data-t="info.reviews">Değerlendirmeler</span><span data-t="info.noreviews">Henüz değerlendirme yok</span>
+        <span data-t="info.release">Çıkış tarihi</span><span data-t="info.date">18 Ara 2026 (v0.4 playtest)</span>
+        <span data-t="info.dev">Geliştirici</span><a href="#ekip">Locus Tuta</a>
+        <span data-t="info.pub">Yayıncı</span><span>BU, BETA BU</span>
       </div>
       <div>
-        <span class="muted small">Bu oyun için kullanıcı etiketleri:</span>
+        <span data-t="tags.title" class="muted small">Bu oyun için kullanıcı etiketleri:</span>
         <div class="tags" style="margin-top:6px">
-          <span>Psikolojik gerilim</span><span>Fotoğrafçılık</span><span>Birinci şahıs</span>
-          <span>Atmosferik</span><span>Hikâye odaklı</span><span>Tek oyunculu</span>
+          <span data-t="tag.1">Psikolojik gerilim</span><span data-t="tag.2">Fotoğrafçılık</span><span data-t="tag.3">Birinci şahıs</span>
+          <span data-t="tag.4">Atmosferik</span><span data-t="tag.5">Hikâye odaklı</span><span data-t="tag.6">Tek oyunculu</span>
         </div>
       </div>
     </aside>
@@ -171,7 +184,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
     <div class="left">
       <section class="buy">
         <div>
-          <h2>Tek Kare – Dikey kesit</h2>
+          <h2 data-t="buy.title">Tek Kare – Dikey kesit</h2>
           <span class="muted" style="font-size:14px" id="buyMeta">Ücretsiz · Windows</span>
         </div>
         <div class="btns">
@@ -180,100 +193,158 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
       </section>
 
       <section class="blk" id="hakkinda">
-        <h2 class="sec">Bu oyun hakkında</h2>
+        <h2 data-t="sec.about" class="sec">Bu oyun hakkında</h2>
         <div class="bant bant-logo"><span>Tek Kare</span><img src="assets/TekKare-removebg-preview.png" alt=""></div>
-        <p class="slogan">Çek. Kusurlu da olsa.</p>
-        <p>Deniz, dedesinin deniz fenerine döner ve onunla geçirdiği anıları eski bir polaroidle yeniden bulur. Tek Kare, mükemmeliyetçiliği konu alan, birinci şahıs bir psikolojik gerilim oyunu.</p>
+        <p data-t="slogan" class="slogan">Çek. Kusurlu da olsa.</p>
+        <p data-t="about.intro">Deniz, dedesinin deniz fenerine döner ve onunla geçirdiği anıları eski bir polaroidle yeniden bulur. Tek Kare, mükemmeliyetçiliği konu alan, birinci şahıs bir psikolojik gerilim oyunu.</p>
         <img class="about-img" id="aboutImg" alt="Vizörden bakınca beliren anı" loading="lazy">
 
-        <div class="bant"><span>Dedenin oltası</span></div>
+        <div class="bant"><span data-t="b.1">Dedenin oltası</span></div>
         <img class="about-gif" src="assets/tekkare_olta.gif" alt="Dedenin oltasıyla balık tutma" loading="lazy">
-        <p>Kıyıdan denize olta at, şamandırayı izle, vurunca çek.</p>
+        <p data-t="p.1">Kıyıdan denize olta at, şamandırayı izle, vurunca çek.</p>
 
-        <div class="bant"><span>Vizörden bak</span></div>
+        <div class="bant"><span data-t="b.2">Vizörden bak</span></div>
         <img class="about-gif" src="assets/tekkare_vizor_ani.gif" alt="Vizörde beliren olta anısı" loading="lazy">
-        <p>Anılar çıplak gözle görünmez; yalnızca kameranın vizöründen bakınca belirirler. Kadraja al, kareyi çek, baskıyı albümüne koy.</p>
+        <p data-t="p.2">Anılar çıplak gözle görünmez; yalnızca kameranın vizöründen bakınca belirirler. Kadraja al, kareyi çek, baskıyı albümüne koy.</p>
 
-        <div class="bant"><span>Öteki benlik yaklaşıyor</span></div>
+        <div class="bant"><span data-t="b.3">Öteki benlik yaklaşıyor</span></div>
         <img class="about-gif" src="assets/tekkare_siluet.gif" alt="Vizörde beliren siluet" loading="lazy">
-        <p>Vizörde beklersen kare netleşir ve anının tamamını okursun. Ama bu sırada hava kararır ve Deniz'in "daha iyisini bekle" diyen öteki benliği yaklaşır. Hemen çekersen anının bir kısmı eksik kalır, ama kare yine de senindir. Gözlerini kapatırsan sesler boğuklaşır, yalnızca ışıklar sızar ve öteki benlik durur.</p>
+        <p data-t="p.3">Vizörde beklersen kare netleşir ve anının tamamını okursun. Ama bu sırada hava kararır ve Deniz'in "daha iyisini bekle" diyen öteki benliği yaklaşır. Hemen çekersen anının bir kısmı eksik kalır, ama kare yine de senindir. Gözlerini kapatırsan sesler boğuklaşır, yalnızca ışıklar sızar ve öteki benlik durur.</p>
 
-        <div class="bant"><span>Uçurumu keşfet</span></div>
+        <div class="bant"><span data-t="b.4">Uçurumu keşfet</span></div>
         <img class="about-gif" src="assets/tekkare_ilk_kadraj.gif" alt="Uçurumdaki yarıktan fenere çıkış" loading="lazy">
-        <p>İskeleden uçurumdaki yarığa, oradan fenere ve bekçi evine. Her köşede dedeyle geçen bir günün izi var.</p>
+        <p data-t="p.4">İskeleden uçurumdaki yarığa, oradan fenere ve bekçi evine. Her köşede dedeyle geçen bir günün izi var.</p>
 
-        <div class="bant"><span>Feneri yanık tut</span></div>
+        <div class="bant"><span data-t="b.5">Feneri yanık tut</span></div>
         <img class="about-gif" src="assets/tekkare_odun.gif" alt="Baltayla odun kırma" loading="lazy">
         <img class="about-gif" src="assets/tekkare_firin_vana.gif" alt="Fırına odun atma ve vana mini oyunu" loading="lazy">
-        <p>Odun kır, fırını besle, vanayı kırmızı alanda bırakıp ışığı döndür. Fener sönerse karanlık hızla gelir.</p>
+        <p data-t="p.5">Odun kır, fırını besle, vanayı kırmızı alanda bırakıp ışığı döndür. Fener sönerse karanlık hızla gelir.</p>
 
-        <p class="muted small">Psyche ve Eros mitinden esinlenmiştir.</p>
+        <p data-t="myth" class="muted small">Psyche ve Eros mitinden esinlenmiştir.</p>
       </section>
 
       <section class="blk" id="gereksinim">
-        <h2 class="sec">Sistem gereksinimleri</h2>
+        <h2 data-t="sec.req" class="sec">Sistem gereksinimleri</h2>
         <div class="req" id="req"></div>
       </section>
 
+      <section class="blk" id="guncellemeler">
+        <h2 class="sec" data-t="sec.log">Güncellemeler</h2>
+        <div class="log" id="log"></div>
+      </section>
+
       <section class="blk">
-        <h2 class="sec">Oyuncu incelemeleri</h2>
+        <h2 data-t="sec.reviews" class="sec">Oyuncu incelemeleri</h2>
         <div class="rv-ozet"><span id="rvOzet" class="muted" style="font-size:15px">Henüz inceleme yok.</span>
           <a class="btn pri" id="rvYaz" target="_blank" rel="noopener" hidden>İnceleme yaz</a></div>
-        <p class="muted small" style="margin:0">Oynadıysan anonim olarak puanını ve görüşünü bırak. İncelemeler kontrol edildikten sonra burada yayınlanır.</p>
+        <p data-t="rv.note" class="muted small" style="margin:0">Oynadıysan anonim olarak puanını ve görüşünü bırak. İncelemeler kontrol edildikten sonra burada yayınlanır.</p>
         <div class="rv-list" id="rvList"></div>
       </section>
     </div>
 
     <aside class="right">
       <div class="card">
-        <h3>Özellikler</h3>
-        <span style="font-size:15px">Tek oyunculu</span>
-        <span style="font-size:15px">Klavye ve fare</span>
-        <span style="font-size:15px">Tam Xbox kontrolcü desteği</span>
-        <span style="font-size:15px">Ayarlanabilir ses ve fare hassasiyeti</span>
+        <h3 data-t="card.feat">Özellikler</h3>
+        <span data-t="feat.1" style="font-size:15px">Tek oyunculu</span>
+        <span data-t="feat.2" style="font-size:15px">Klavye ve fare</span>
+        <span data-t="feat.3" style="font-size:15px">Tam Xbox kontrolcü desteği</span>
+        <span data-t="feat.4" style="font-size:15px">Ayarlanabilir ses ve fare hassasiyeti</span>
       </div>
       <div class="card">
-        <h3>Dil desteği</h3>
+        <h3 data-t="card.lang">Dil desteği</h3>
         <div class="lang">
-          <span></span><span class="c muted">Arayüz</span><span class="c muted">Altyazı</span>
-          <span>Türkçe</span><span class="c ok">✓</span><span class="c ok">✓</span>
-          <span>İngilizce</span><span class="c ok">✓</span><span class="c ok">✓</span>
+          <span></span><span data-t="lang.ui" class="c muted">Arayüz</span><span data-t="lang.sub" class="c muted">Altyazı</span>
+          <span data-t="lang.tr">Türkçe</span><span class="c ok">✓</span><span class="c ok">✓</span>
+          <span data-t="lang.en">İngilizce</span><span class="c ok">✓</span><span class="c ok">✓</span>
         </div>
       </div>
       <div class="card" id="ekip">
-        <h3>Ekip</h3>
+        <h3 data-t="card.team">Ekip</h3>
         <span><b>Arda</b> · Lead Game Developer</span>
         <span><b>Nazım</b> · Co-Game Developer</span>
         <span><b>Şevval</b> · Game Artist</span>
         <span><b>Mert</b> · Narrative, Level &amp; Audio Designer</span>
         <span><b>Murat Can</b> · Product Manager, Game, Narrative, Level &amp; Audio Designer</span>
-        <span class="muted" style="margin-top:4px">Psikolojik danışmanlık: İlayda Hanım</span>
+        <span data-t="team.adv" class="muted" style="margin-top:4px">Psikolojik danışmanlık: İlayda Hanım</span>
       </div>
       <div class="card" style="font-size:15px">
-        <h3>Bağlantılar</h3>
-        <a href="#" id="lnkFeedback" class="hide" target="_blank" rel="noopener noreferrer">Geri bildirim formu</a>
+        <h3 data-t="card.links">Bağlantılar</h3>
+        <a href="#" id="lnkFeedback" class="hide" target="_blank" rel="noopener noreferrer" data-t="links.feedback">Geri bildirim formu</a>
+        <a href="#" id="lnkContact" class="hide" target="_blank" rel="noopener noreferrer" data-t="links.contact">İletişim formu</a>
         <a href="#" id="lnkTiktok" class="hide" target="_blank" rel="noopener noreferrer">TikTok</a>
-        <a href="#ust" id="lnkTrailer" class="hide">Fragman</a>
+        <a href="#ust" id="lnkTrailer" class="hide" data-t="links.trailer">Fragman</a>
       </div>
     </aside>
   </div>
 </main>
 
-<footer><p>İstanbul Beykent Üniversitesi · Dijital Oyun Tasarımı · Oyun Geliştirme dersi öğrenci projesi. Bu sayfa ekibin kendi tanıtım sayfasıdır; herhangi bir mağazayla bağlantılı değildir.</p></footer>
+<footer><p data-t="footer">İstanbul Beykent Üniversitesi · Dijital Oyun Tasarımı · Oyun Geliştirme dersi öğrenci projesi. Bu sayfa ekibin kendi tanıtım sayfasıdır; herhangi bir mağazayla bağlantılı değildir.</p></footer>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Görüntü"><button class="x" type="button" aria-label="Kapat">×</button><img alt=""></div>
 <script src="config.js"></script>
 <script>
 (function(){
   const C = window.TEK_KARE_STORE || {};
-  // Oyuncu incelemeleri: Google Form yanıt tablosu (CSV). Başlıklar anahtar kelimeyle bulunur:
-  // "tavsiye" (Evet/Hayır), "puan" (1-5), "yorum"/"görüş", "ad", "onay" (doluysa yayınlanır).
+  const $ = id => document.getElementById(id);
+  const el = (tag, props, kids) => { const e = document.createElement(tag); Object.assign(e, props||{}); (kids||[]).forEach(k=>e.append(k)); return e; };
+
+  /* ---- Dil (TR / EN). Sabit metinler data-t ile işaretli; Türkçesi HTML'de, İngilizcesi burada. ---- */
+  const EN = {
+    'nav.about':'About', 'nav.req':'System Requirements', 'nav.log':'Updates', 'nav.team':'Team', 'nav.feedback':'Feedback',
+    'crumb':'All Games › Psychological Thriller › Tek Kare', 'hdr.ph':'Cover art coming soon',
+    'side.desc':'Deniz can see the memories shared with Grandpa only through the viewfinder of an old Polaroid. Wait for the frame to sharpen, or take the shot, flawed as it may be, before the other self catches up.',
+    'info.reviews':'All Reviews', 'info.noreviews':'No reviews yet', 'info.release':'Release Date', 'info.date':'18 Dec 2026 (v0.4 playtest)',
+    'info.dev':'Developer', 'info.pub':'Publisher', 'tags.title':'Popular user-defined tags for this product:',
+    'tag.1':'Psychological Thriller', 'tag.2':'Photography', 'tag.3':'First-Person', 'tag.4':'Atmospheric', 'tag.5':'Story Rich', 'tag.6':'Singleplayer',
+    'buy.title':'Tek Kare – Vertical Slice', 'sec.about':'About This Game', 'slogan':"Take it. Even if it's imperfect.",
+    'about.intro':"Deniz returns to Grandpa's lighthouse and finds their shared memories again through an old Polaroid. Tek Kare is a first-person psychological thriller about perfectionism.",
+    'b.1':"Grandpa's Fishing Rod", 'p.1':'Cast from the shore, watch the bobber, reel in when it bites.',
+    'b.2':'Look Through the Viewfinder', 'p.2':"Memories are invisible to the naked eye; they only appear through the camera's viewfinder. Frame it, take the shot, put the print in your album.",
+    'b.3':'The Other Self Draws Near', 'p.3':"Wait in the viewfinder and the frame sharpens, letting you read the whole memory. But meanwhile night falls, and Deniz's other self, the one that says \"wait for something better\", draws near. Shoot right away and part of the memory stays missing, but the frame is still yours. Close your eyes and sounds grow muffled, only light seeps through, and the other self stops.",
+    'b.4':'Explore the Cliffs', 'p.4':"From the pier to the crevice in the cliff, then on to the lighthouse and the keeper's house. Every corner holds a trace of a day spent with Grandpa.",
+    'b.5':'Keep the Light Burning', 'p.5':'Split wood, feed the furnace, release the valve in the red zone to turn the light. If the lighthouse goes dark, darkness comes fast.',
+    'myth':'Inspired by the myth of Psyche and Eros.',
+    'sec.req':'System Requirements', 'sec.log':'Updates', 'sec.reviews':'Player Reviews',
+    'rv.note':'Played it? Leave your score and thoughts anonymously. Reviews are published here after moderation.',
+    'card.feat':'Features', 'feat.1':'Single-player', 'feat.2':'Keyboard and mouse', 'feat.3':'Full Xbox controller support', 'feat.4':'Adjustable audio and mouse sensitivity',
+    'card.lang':'Languages', 'lang.ui':'Interface', 'lang.sub':'Subtitles', 'lang.tr':'Turkish', 'lang.en':'English',
+    'card.team':'Team', 'team.adv':'Psychology consultant: İlayda Hanım', 'card.links':'Links',
+    'links.feedback':'Feedback form', 'links.contact':'Contact form', 'links.trailer':'Trailer',
+    'footer':"Istanbul Beykent University · Digital Game Design · Game Development course student project. This page is the team's own showcase and is not affiliated with any store."
+  };
+  const S = { // koddan yazılan metinler
+    tr:{free:'Ücretsiz · Windows', dl:'Ücretsiz indir', soon:'Yakında', noRv:'Henüz inceleme yok.', write:'İnceleme yaz', rec:'👍 Öneriyor', notRec:'👎 Önermiyor',
+        anon:'Anonim oyuncu', rvCount:(n,y,o)=>`(${n} inceleme, %${y} olumlu${o})`, avg:a=>` · ortalama ${a}/5`,
+        min:'En düşük', recm:'Önerilen', os:'İşletim sistemi', cpu:'İşlemci', ram:'Bellek', gpu:'Ekran kartı', storage:'Depolama', media:'Fragman ve ekran görüntüleri yakında.',
+        lab:['Olumsuz','Çoğunlukla Olumsuz','Karışık','Çoğunlukla Olumlu','Olumlu','Çok Olumlu','Son Derece Olumlu'], tarih:'tr-TR'},
+    en:{free:'Free · Windows', dl:'Download for free', soon:'Coming soon', noRv:'No reviews yet.', write:'Write a review', rec:'👍 Recommended', notRec:'👎 Not Recommended',
+        anon:'Anonymous player', rvCount:(n,y,o)=>`(${n} review${n>1?'s':''}, ${y}% positive${o})`, avg:a=>` · average ${a}/5`,
+        min:'Minimum', recm:'Recommended', os:'OS', cpu:'Processor', ram:'Memory', gpu:'Graphics', storage:'Storage', media:'Trailer and screenshots coming soon.',
+        lab:['Negative','Mostly Negative','Mixed','Mostly Positive','Positive','Very Positive','Overwhelmingly Positive'], tarih:'en-GB'}
+  };
+  const kayit = { al(){ try { return localStorage.getItem('tk-dil'); } catch (e) { return null; } }, yaz(v){ try { localStorage.setItem('tk-dil', v); } catch (e) {} } };
+  const q = new URLSearchParams(location.search).get('lang');
+  let dil = (q === 'en' || q === 'tr') ? q : (kayit.al() || ((navigator.language || 'tr').toLowerCase().startsWith('tr') ? 'tr' : 'en'));
+  const L = () => S[dil];
+
+  function sabitler() {
+    document.documentElement.lang = dil;
+    document.querySelectorAll('[data-t]').forEach(e => {
+      if (e.dataset.tr === undefined) e.dataset.tr = e.innerHTML;
+      const en = EN[e.dataset.t];
+      e.innerHTML = dil === 'en' && en ? en : e.dataset.tr;
+    });
+    document.querySelectorAll('.dil button').forEach(b => b.classList.toggle('on', b.dataset.dil === dil));
+  }
+
+  /* ---- Oyuncu incelemeleri: Google Form yanıt tablosu (CSV). Başlıklar anahtar kelimeyle bulunur:
+     "tavsiye" (Evet/Hayır), "puan" (1-5), "yorum"/"görüş", "ad", "onay" (doluysa yayınlanır). ---- */
   function csvOku(t) {
-    const satir = [], hucre = []; let h = '', q = false, row = [];
+    const satir = []; let h = '', qt = false, row = [];
     for (let i = 0; i < t.length; i++) {
       const ch = t[i];
-      if (q) { if (ch === '"') { if (t[i + 1] === '"') { h += '"'; i++; } else q = false; } else h += ch; }
-      else if (ch === '"') q = true;
+      if (qt) { if (ch === '"') { if (t[i + 1] === '"') { h += '"'; i++; } else qt = false; } else h += ch; }
+      else if (ch === '"') qt = true;
       else if (ch === ',') { row.push(h); h = ''; }
       else if (ch === '\n' || ch === '\r') { if (ch === '\r' && t[i + 1] === '\n') i++; row.push(h); h = ''; satir.push(row); row = []; }
       else h += ch;
@@ -281,12 +352,18 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
     if (h || row.length) { row.push(h); satir.push(row); }
     return satir.filter(r => r.some(x => x.trim()));
   }
-  async function incelemeler() {
-    const yaz = document.getElementById('rvYaz');
-    if (C.reviewFormUrl) { yaz.href = C.reviewFormUrl; yaz.hidden = false; }
+  let rvRows = null;
+  async function incelemeYukle() {
     if (!C.reviewsCsvUrl) return;
-    let rows; try { rows = csvOku(await (await fetch(C.reviewsCsvUrl, { cache: 'no-store' })).text()); } catch (e) { return; }
-    if (rows.length < 2) return;
+    try { rvRows = csvOku(await (await fetch(C.reviewsCsvUrl, { cache: 'no-store' })).text()); } catch (e) { rvRows = null; }
+    incelemeCiz();
+  }
+  function incelemeCiz() {
+    const yaz = $('rvYaz'); yaz.textContent = L().write;
+    if (C.reviewFormUrl) { yaz.href = C.reviewFormUrl; yaz.hidden = false; }
+    const ozet = $('rvOzet'), kutu = $('rvList');
+    ozet.className = 'muted'; ozet.style.fontSize = '15px'; ozet.textContent = L().noRv; kutu.replaceChildren();
+    const rows = rvRows; if (!rows || rows.length < 2) return;
     const bas = rows[0].map(x => x.toLocaleLowerCase('tr'));
     const bul = (...k) => bas.findIndex(b => k.some(x => b.includes(x)));
     const iT = bul('tavsiye', 'öneri'), iP = bul('puan'), iY = bul('yorum', 'görüş', 'inceleme'), iA = bul('ad', 'rumuz'), iO = bul('onay'), iZ = bul('zaman');
@@ -294,59 +371,67 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
     if (!list.length) return;
     const ok = r => { const t = (r[iT] || '').toLocaleLowerCase('tr'); if (iT >= 0 && t) return t.startsWith('evet') || t.includes('öneri'); return Number(r[iP]) >= 4; };
     const n = list.length, pos = list.filter(ok).length, y = Math.round(pos * 100 / n);
-    const et = y >= 95 && n >= 50 ? 'Son Derece Olumlu' : y >= 80 ? (n >= 50 ? 'Çok Olumlu' : 'Olumlu') : y >= 70 ? 'Çoğunlukla Olumlu' : y >= 40 ? 'Karışık' : y >= 20 ? 'Çoğunlukla Olumsuz' : 'Olumsuz';
+    const li = y >= 95 && n >= 50 ? 6 : y >= 80 ? (n >= 50 ? 5 : 4) : y >= 70 ? 3 : y >= 40 ? 2 : y >= 20 ? 1 : 0;
     const sinif = y >= 70 ? 'rv-pos' : y >= 40 ? 'rv-mix' : 'rv-neg';
     const puanlar = list.map(r => Number(r[iP])).filter(x => x >= 1 && x <= 5);
-    const ort = puanlar.length ? ` · ortalama ${(puanlar.reduce((a, b) => a + b, 0) / puanlar.length).toFixed(1)}/5` : '';
-    document.getElementById('rvOzet').outerHTML = `<span id="rvOzet"><b class="${sinif}">${et}</b> <span class="muted">(${n} inceleme, %${y} olumlu${ort})</span></span>`;
-    const kutu = document.getElementById('rvList');
+    const ort = puanlar.length ? L().avg((puanlar.reduce((a, b) => a + b, 0) / puanlar.length).toFixed(1)) : '';
+    ozet.className = ''; ozet.style.fontSize = '';
+    ozet.replaceChildren(el('b', {className: sinif, textContent: L().lab[li]}), ' ', el('span', {className:'muted', textContent: L().rvCount(n, y, ort)}));
     list.slice().reverse().forEach(r => {
-      const d = document.createElement('div'); d.className = 'rv';
-      const ust = document.createElement('div'); ust.className = 'ust';
-      const t = document.createElement('span'); t.className = 'tav ' + (ok(r) ? 'rv-pos' : 'rv-neg');
-      t.textContent = (ok(r) ? '👍 Öneriyor' : '👎 Önermiyor') + (Number(r[iP]) >= 1 ? '  ' + '★'.repeat(Number(r[iP])) + '☆'.repeat(5 - Number(r[iP])) : '');
-      const a = document.createElement('span'); a.textContent = ((iA >= 0 && r[iA].trim()) || 'Anonim oyuncu') + (iZ >= 0 && r[iZ] ? ' · ' + r[iZ].split(' ')[0] : '');
-      ust.append(t, a); d.append(ust);
-      if (iY >= 0 && r[iY].trim()) { const p = document.createElement('p'); p.textContent = r[iY].trim(); d.append(p); }
+      const d = el('div', {className:'rv'}), ust = el('div', {className:'ust'});
+      const p = Number(r[iP]);
+      ust.append(el('span', {className:'tav ' + (ok(r) ? 'rv-pos' : 'rv-neg'), textContent:(ok(r) ? L().rec : L().notRec) + (p >= 1 ? '  ' + '★'.repeat(p) + '☆'.repeat(5 - p) : '')}),
+                 el('span', {textContent:((iA >= 0 && (r[iA] || '').trim()) || L().anon) + (iZ >= 0 && r[iZ] ? ' · ' + r[iZ].split(' ')[0] : '')}));
+      d.append(ust);
+      if (iY >= 0 && (r[iY] || '').trim()) d.append(el('p', {textContent: r[iY].trim()}));
       kutu.append(d);
     });
   }
-  incelemeler();
-  const $ = id => document.getElementById(id);
-  const el = (tag, props, kids) => { const e = document.createElement(tag); Object.assign(e, props||{}); (kids||[]).forEach(k=>e.append(k)); return e; };
-  const ytId = u => { const m = String(u||'').match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/)([\w-]{11})/); return m ? m[1] : null; };
+
+  /* ---- Güncellemeler (config.js > changelog) ---- */
+  function gunluk() {
+    const kutu = $('log'); kutu.replaceChildren();
+    const list = C.changelog || [];
+    if (!list.length) { $('guncellemeler').classList.add('hide'); return; }
+    list.forEach((g, i) => {
+      const t = g.tarih ? new Date(g.tarih + 'T12:00:00').toLocaleDateString(L().tarih, {day:'numeric', month:'long', year:'numeric'}) : '';
+      const sum = el('summary', {}, [el('b', {textContent: g.surum || ''}), el('span', {className:'t', textContent: (g.baslik || {})[dil] || (g.baslik || {}).tr || ''}), el('span', {className:'d', textContent: t})]);
+      const ul = el('ul'); (((g.maddeler || {})[dil]) || (g.maddeler || {}).tr || []).forEach(m => ul.append(el('li', {textContent: m})));
+      const d = el('details', {open: i === 0}, [sum, ul]);
+      kutu.append(d);
+    });
+  }
+
+  /* ---- Bağlantılar, üst bilgi, indir ---- */
   const link = (id, url) => { const a = $(id); if (url) { a.href = url; a.classList.remove('hide'); } };
-
-  /* Bağlantılar */
-  link('navFeedback', C.feedbackUrl); link('lnkFeedback', C.feedbackUrl); link('lnkTiktok', C.tiktokUrl);
-
-  /* Üst bilgi */
-  $('buyMeta').textContent = 'Ücretsiz · Windows' + (C.version ? ' · ' + C.version : '');
+  link('navFeedback', C.feedbackUrl); link('lnkFeedback', C.feedbackUrl); link('lnkTiktok', C.tiktokUrl); link('lnkContact', C.contactUrl);
   if (C.headerImage) $('hdr').replaceChildren(el('img', {src:C.headerImage, alt:'Tek Kare'}));
   [['Süre', C.duration], ['Son sayısı', C.endings]].forEach(f => {
     if (f[1]) $('facts').append(el('div', {}, [el('span', {className:'fl', textContent:f[0]}), el('span', {className:'fv', textContent:f[1]})]));
   });
   if (!$('facts').children.length) $('facts').classList.add('hide');
   if (C.aboutImage) { const i = $('aboutImg'); i.src = C.aboutImage; i.style.display = 'block'; }
+  function indir() {
+    $('buyMeta').textContent = L().free + (C.version ? ' · ' + C.version : '');
+    const dl = $('dl');
+    if (C.downloadUrl) { dl.href = C.downloadUrl; dl.textContent = L().dl; dl.removeAttribute('aria-disabled'); }
+    else dl.textContent = L().soon;
+  }
 
-  /* İndir */
-  const dl = $('dl');
-  if (C.downloadUrl) { dl.href = C.downloadUrl; dl.textContent = 'Ücretsiz indir'; dl.removeAttribute('aria-disabled'); }
-
-  /* Medya galerisi: fragman + ekran görüntüleri */
+  /* ---- Medya galerisi: fragman + ekran görüntüleri ---- */
+  const ytId = u => { const m = String(u||'').match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/)([\w-]{11})/); return m ? m[1] : null; };
   const items = [];
   const yid = ytId(C.youtubeUrl);
   if (yid || C.localVideo) items.push({type:'trailer', thumb: C.cover || (yid ? 'https://i.ytimg.com/vi/'+yid+'/hqdefault.jpg' : '')});
   (C.screenshots||[]).forEach((s,i) => items.push({type:'img', src:s, n:i+1}));
   const stage = $('stage'), thumbs = $('thumbs'); let cur = 0;
-
   function playTrailer(useLocal){
     stage.replaceChildren();
     if (yid && !useLocal) {
-      stage.append(el('iframe', {src:'https://www.youtube-nocookie.com/embed/'+yid+'?autoplay=1', title:'Tek Kare fragmanı', allowFullscreen:true,
+      stage.append(el('iframe', {src:'https://www.youtube-nocookie.com/embed/'+yid+'?autoplay=1', title:'Tek Kare', allowFullscreen:true,
         allow:'autoplay; encrypted-media; picture-in-picture; fullscreen'}));
       if (C.localVideo) {
-        const fb = el('button', {type:'button', className:'btn', textContent:'Video açılmıyor mu? Yedek videoyu oynat'});
+        const fb = el('button', {type:'button', className:'btn', textContent: dil === 'en' ? "Video won't play? Play the backup" : 'Video açılmıyor mu? Yedek videoyu oynat'});
         fb.style.cssText = 'position:absolute;right:8px;bottom:8px;min-height:34px;font-size:13px;padding:0 12px';
         fb.onclick = () => playTrailer(true); stage.append(fb);
       }
@@ -359,32 +444,31 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
     stage.replaceChildren();
     if (it.type === 'img') stage.append(el('img', {src:it.src, alt:'Ekran görüntüsü '+it.n}));
     else {
-      if (it.thumb) stage.append(el('img', {src:it.thumb, alt:'Fragman kapağı'}));
-      const p = el('button', {className:'play', type:'button', ariaLabel:'Fragmanı oynat'}, [el('span', {textContent:'▶'})]);
+      if (it.thumb) stage.append(el('img', {src:it.thumb, alt:''}));
+      const p = el('button', {className:'play', type:'button', ariaLabel:'▶'}, [el('span', {textContent:'▶'})]);
       p.firstChild.style.fontSize = '28px'; p.onclick = () => playTrailer(false); stage.append(p);
     }
     if (items.length > 1) {
-      const l = el('button', {className:'arrow l', type:'button', ariaLabel:'Önceki', textContent:'‹'}); l.onclick = () => show(cur-1);
-      const r = el('button', {className:'arrow r', type:'button', ariaLabel:'Sonraki', textContent:'›'}); r.onclick = () => show(cur+1);
+      const l = el('button', {className:'arrow l', type:'button', ariaLabel:'‹', textContent:'‹'}); l.onclick = () => show(cur-1);
+      const r = el('button', {className:'arrow r', type:'button', ariaLabel:'›', textContent:'›'}); r.onclick = () => show(cur+1);
       stage.append(l, r);
     }
     [...thumbs.children].forEach((t,k) => t.classList.toggle('on', k === cur));
   }
-  if (!items.length) {
-    stage.textContent = 'Fragman ve ekran görüntüleri yakında.';
-  } else {
+  if (!items.length) stage.textContent = L().media;
+  else {
     items.forEach((it,i) => {
-      const b = el('button', {className:'thumb', type:'button', ariaLabel: it.type==='img' ? 'Ekran '+it.n : 'Fragman'});
+      const b = el('button', {className:'thumb', type:'button', ariaLabel: it.type==='img' ? String(it.n) : '▶'});
       const src = it.type==='img' ? it.src : it.thumb;
       if (src) b.append(el('img', {src, alt:''}));
-      if (it.type==='trailer') b.append(el('span', {className:'tag', textContent:'▶ Fragman'}));
+      if (it.type==='trailer') b.append(el('span', {className:'tag', textContent:'▶'}));
       b.onclick = () => show(i); thumbs.append(b);
     });
     show(0);
     if (items[0].type === 'trailer') { const t = $('lnkTrailer'); t.classList.remove('hide'); t.onclick = () => { show(0); playTrailer(false); }; }
   }
 
-  /* Büyük görüntü */
+  /* ---- Büyük görüntü ---- */
   const lb = $('lb'), lbImg = lb.querySelector('img');
   const ac = (src, alt) => { lbImg.src = src; lbImg.alt = alt || ''; lb.classList.add('on'); };
   const kapat = () => { if (document.fullscreenElement) document.exitFullscreen(); lb.classList.remove('on'); lbImg.removeAttribute('src'); };
@@ -392,23 +476,29 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
     const t = e.target;
     if (t.tagName === 'IMG' && (t.closest('#stage') || t.classList.contains('about-img') || t.classList.contains('about-gif'))) ac(t.src, t.alt);
   });
-  lbImg.addEventListener('click', e => {
-    e.stopPropagation();
-    if (document.fullscreenElement) document.exitFullscreen();
-    else if (lbImg.requestFullscreen) lbImg.requestFullscreen();
-  });
+  lbImg.addEventListener('click', e => { e.stopPropagation(); if (document.fullscreenElement) document.exitFullscreen(); else if (lbImg.requestFullscreen) lbImg.requestFullscreen(); });
   lb.addEventListener('click', kapat);
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('on') && !document.fullscreenElement) kapat(); });
 
-  /* Sistem gereksinimleri */
-  const labels = {os:'İşletim sistemi', cpu:'İşlemci', ram:'Bellek', gpu:'Ekran kartı', storage:'Depolama'};
-  const block = (title, r) => {
-    const d = el('div', {}, [el('b', {textContent:title})]);
-    Object.keys(labels).forEach(k => { if (r && r[k]) d.append(el('span', {}, [el('span', {className:'k', textContent:labels[k]+': '}), r[k]])); });
-    return d;
-  };
-  const rq = C.requirements || {};
-  $('req').append(block('En düşük', rq.min), block('Önerilen', rq.rec));
+  /* ---- Sistem gereksinimleri (config değerleri Türkçe yazılmışsa İngilizcede de aynen görünür) ---- */
+  function gereksinim() {
+    const block = (title, r) => {
+      const d = el('div', {}, [el('b', {textContent:title})]);
+      ['os','cpu','ram','gpu','storage'].forEach(k => { if (r && r[k]) d.append(el('span', {}, [el('span', {className:'k', textContent:L()[k]+': '}), r[k]])); });
+      return d;
+    };
+    const rq = C.requirements || {};
+    $('req').replaceChildren(block(L().min, rq.min), block(L().recm, rq.rec));
+  }
+
+  function hepsi() { sabitler(); indir(); gunluk(); gereksinim(); incelemeCiz(); }
+  document.querySelectorAll('.dil button').forEach(b => b.addEventListener('click', () => {
+    dil = b.dataset.dil; kayit.yaz(dil);
+    const u = new URL(location.href); u.searchParams.set('lang', dil); history.replaceState(null, '', u);
+    hepsi();
+  }));
+  hepsi();
+  incelemeYukle();
 })();
 </script>
 </body>

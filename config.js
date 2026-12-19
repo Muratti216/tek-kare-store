@@ -7,6 +7,7 @@ window.TEK_KARE_STORE = {
   downloadUrl: "https://github.com/Muratti216/tek-kare-store/releases/download/v0.4/TekKare-v0.4.zip",        // build'in indirme linki (hazır olunca)
   feedbackUrl: "",        // geri bildirim formu linki
   tiktokUrl: "",          // TikTok / Instagram linki
+  contactUrl: "",         // iletişim formu (Google Form) linki; boşsa gizli
   reviewFormUrl: "https://forms.gle/eXd7EGU3PBMCfnfo6",      // "İnceleme yaz" düğmesi: Google Form linki
   reviewsCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRJOoKf6Csmw9TRuCxU63Y-Ue37FwBtf0VyYcZ50XuvSCQLbPNISBv4ScO2FMKzAZmORTGBWZhMC4jo/pub?gid=860616297&single=true&output=csv",      // formun yanıt tablosu, "Web'de yayınla > CSV" linki (pub?output=csv)
 
@@ -16,6 +17,25 @@ window.TEK_KARE_STORE = {
   headerImage: "assets/baslik.jpg",        // başlık görseli, örn: "assets/baslik.jpg" (920x430)
   aboutImage: "assets/tekkare_vizor_mektup.gif",         // açıklama görseli / GIF, örn: "assets/aciklama.gif"
   screenshots: ["assets/ekran2.jpg", "assets/ekran4.jpg", "assets/ekran5.jpg", "assets/ekran10.jpg", "assets/ekran7.jpg", "assets/ekran9.jpg", "assets/ekran6.jpg", "assets/ekran8.jpg"],        // örn: ["assets/ekran1.jpg", "assets/ekran2.jpg"] (1920x1080)
+
+  // Güncellemeler (en yeni en üstte). tarih: YYYY-AA-GG. İngilizcesi yoksa Türkçesi görünür.
+  changelog: [
+    { surum: "v0.4", tarih: "2026-12-18",
+      baslik: { tr: "Playtest sürümü", en: "Playtest build" },
+      maddeler: {
+        tr: ["Uçurumdan fenere uzanan yeni yol: tahta merdivenler, kaya yarığı ve manzara noktası",
+             "Fırın ve vana mini oyunu: odunu at, vanayı kırmızı alanda bırak",
+             "Bekçi evinin verandası: sallanan sandalye, radyo ve dedenin piposu",
+             "Depoda çekmeceli tezgâh; bazı anılar artık çekmecelerde saklı",
+             "Tam Xbox kontrolcü desteği ve İngilizce dil",
+             "Gece aydınlatması ve depo atmosferi yenilendi"],
+        en: ["A new path from the cliffs to the lighthouse: wooden stairs, a rock crevice and a lookout",
+             "Furnace and valve mini-game: throw in the wood, release the valve in the red zone",
+             "The keeper's porch: a rocking chair, a radio and Grandpa's pipe",
+             "A workbench with drawers in the storeroom; some memories now hide in drawers",
+             "Full Xbox controller support and English language",
+             "Reworked night lighting and storeroom atmosphere"] } }
+  ],
 
   requirements: {         // boş bırakılan satırlar gizlenir
     min: { os: "Windows 10 64-bit", cpu: "", ram: "", gpu: "", storage: "" },
