@@ -268,7 +268,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
         <span data-t="feat.1" style="font-size:15px">Tek oyunculu</span>
         <span data-t="feat.2" style="font-size:15px">Klavye ve fare</span>
         <span data-t="feat.3" style="font-size:15px">Tam Xbox kontrolcü desteği</span>
-        <span data-t="feat.4" style="font-size:15px">Ayarlanabilir ses ve fare hassasiyeti</span>
+        <span data-t="feat.5" style="font-size:15px">Tam DualSense desteği: adaptif tetik ve titreşim</span>
+        <span data-t="feat.4" style="font-size:15px">Ayarlanabilir ses, hassasiyet, titreşim ve tetik sertliği</span>
+        <span data-t="feat.6" style="font-size:15px">Parlaklık ayarı</span>
       </div>
       <div class="card">
         <h3 data-t="card.lang">Dil desteği</h3>
@@ -327,7 +329,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
     'myth':'Inspired by the myth of Psyche and Eros.',
     'sec.req':'System Requirements', 'sec.log':'Updates', 'sec.reviews':'Player Reviews',
     'rv.note':'Played it? Leave your score and thoughts anonymously. Reviews are published here after moderation.',
-    'card.feat':'Features', 'feat.1':'Single-player', 'feat.2':'Keyboard and mouse', 'feat.3':'Full Xbox controller support', 'feat.4':'Adjustable audio and mouse sensitivity',
+    'card.feat':'Features', 'feat.1':'Single-player', 'feat.2':'Keyboard and mouse', 'feat.3':'Full Xbox controller support', 'feat.4':'Adjustable audio, sensitivity, vibration and trigger resistance', 'feat.5':'Full DualSense support: adaptive triggers and haptics', 'feat.6':'Brightness calibration',
     'card.lang':'Languages', 'lang.ui':'Interface', 'lang.sub':'Subtitles', 'lang.tr':'Turkish', 'lang.en':'English',
     'card.team':'Team', 'team.adv':'Psychology consultant: İlayda Hanım', 'team.thanks':'Special thanks · Design: Ceyda Kuyucu, Nimet Nuhoğlu, Zeynep Gül', 'card.links':'Links',
     'links.feedback':'Feedback form', 'links.contact':'Contact form', 'links.trailer':'Trailer',
@@ -428,7 +430,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
   const link = (id, url) => { const a = $(id); if (url) { a.href = url; a.classList.remove('hide'); } };
   link('navFeedback', C.feedbackUrl); link('lnkFeedback', C.feedbackUrl); link('lnkTiktok', C.tiktokUrl); link('lnkContact', C.contactUrl);
   if (C.headerImage) $('hdr').replaceChildren(el('img', {src:C.headerImage, alt:'Tek Kare'}));
-  [['Süre', C.duration], ['Son sayısı', C.endings]].forEach(f => {
+  $('facts').replaceChildren(); $('facts').classList.remove('hide');
+  [[dil === 'en' ? 'Length' : 'Süre', dil === 'en' ? String(C.duration||'').replace(/dk/g,'min').replace('1. gün','day 1') : C.duration], [dil === 'en' ? 'Endings' : 'Son sayısı', C.endings]].forEach(f => {
     if (f[1]) $('facts').append(el('div', {}, [el('span', {className:'fl', textContent:f[0]}), el('span', {className:'fv', textContent:f[1]})]));
   });
   if (!$('facts').children.length) $('facts').classList.add('hide');

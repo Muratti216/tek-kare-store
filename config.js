@@ -1,7 +1,7 @@
 /* Tek Kare mağaza sayfası ayarları.
    Linkleri ve görselleri sadece buradan değiştir. Boş ("") bırakılan alanlar sayfada gizlenir. */
 window.TEK_KARE_STORE = {
-  duration: "",           // hızlı bilgi: oyun süresi, örn: "15-20 dk" (boşsa gizli)
+  duration: "10–15 dk (1. gün)",           // hızlı bilgi: oyun süresi, örn: "15-20 dk" (boşsa gizli)
   endings: "",            // hızlı bilgi: kaç son var, örn: "2" (boşsa gizli)
   version: "v0.5",            // örn: "v0.1"
   downloadUrl: "https://github.com/Muratti216/tek-kare-store/releases/latest/download/TekKare-Windows.zip",        // build'in indirme linki (hazır olunca)
@@ -12,8 +12,8 @@ window.TEK_KARE_STORE = {
   reviewsCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRJOoKf6Csmw9TRuCxU63Y-Ue37FwBtf0VyYcZ50XuvSCQLbPNISBv4ScO2FMKzAZmORTGBWZhMC4jo/pub?gid=860616297&single=true&output=csv",      // formun yanıt tablosu, "Web'de yayınla > CSV" linki (pub?output=csv)
 
   youtubeUrl: "",         // fragman: YouTube linki (asıl kaynak)
-  localVideo: "",         // yedek video, örn: "assets/fragman.mp4" (100 MB altı)
-  cover: "",              // fragman kapağı, örn: "assets/kapak.jpg" (1920x1080)
+  localVideo: "assets/fragman.mp4",         // yedek video, örn: "assets/fragman.mp4" (100 MB altı)
+  cover: "assets/kapak.jpg",              // fragman kapağı, örn: "assets/kapak.jpg" (1920x1080)
   headerImage: "assets/baslik.jpg",        // başlık görseli, örn: "assets/baslik.jpg" (920x430)
   aboutImage: "assets/tekkare_vizor_mektup.gif",         // açıklama görseli / GIF, örn: "assets/aciklama.gif"
   screenshots: ["assets/ekran2.jpg", "assets/ekran14.jpg", "assets/ekran4.jpg", "assets/ekran5.jpg", "assets/ekran10.jpg", "assets/ekran7.jpg", "assets/ekran9.jpg", "assets/ekran6.jpg", "assets/ekran8.jpg"],        // örn: ["assets/ekran1.jpg", "assets/ekran2.jpg"] (1920x1080)
@@ -53,7 +53,7 @@ window.TEK_KARE_STORE = {
   ],
 
   requirements: {         // boş bırakılan satırlar gizlenir
-    min: { os: "Windows 10 64-bit", cpu: "", ram: "", gpu: "", storage: "" },
-    rec: { os: "Windows 10/11 64-bit", cpu: "", ram: "", gpu: "", storage: "" }
+    min: { os: "Windows 10 64-bit", cpu: "", ram: "", gpu: "", storage: "500 MB" },
+    rec: { os: "Windows 10/11 64-bit", cpu: "Intel Core i5 / AMD Ryzen 5", ram: "8 GB RAM", gpu: "NVIDIA GTX 1060 / AMD RX 580", storage: "500 MB" }
   }
 };
